@@ -16,8 +16,8 @@ Fedora omits patent-encumbered codecs by default. Restoring full hardware-accele
 ### Enable RPM Fusion and Swap FFmpeg
 ~~~sh
 sudo dnf install \
-  https://mirrors.rpmfusion.org/free/fedora/rpmfusion-free-release-$\(rpm -E %fedora).noarch.rpm \
-  https://mirrors.rpmfusion.org/nonfree/fedora/rpmfusion-nonfree-release-$\(rpm -E %fedora).noarch.rpm
+  https://mirrors.rpmfusion.org/free/fedora/rpmfusion-free-release-$(rpm -E %fedora).noarch.rpm \
+  https://mirrors.rpmfusion.org/nonfree/fedora/rpmfusion-nonfree-release-$(rpm -E %fedora).noarch.rpm
 
 sudo dnf swap ffmpeg-free ffmpeg --allowerasing
 sudo dnf install @multimedia --setopt="install_weak_deps=False" --exclude=PackageKit-gstreamer-plugin
@@ -62,3 +62,12 @@ ls -l /dev/dri/
 * Automatic remuxing occurs after a successful recording stop. It does not provide crash protection: if OBS crashes or the machine loses power, remuxing may never happen.
 * Retain the original MKV until the remuxed MP4 has been verified.
 
+## 4. Pipewire and Microphones
+
+`Helvum` is a visual patchbay for PipeWire: it shows which audio sources are connected to which destinations and lets me rewire them. For a mic plus all desktop audio on separate tracks, OBS is enough. Add an Audio Input Capture (like my Røde) and an Audio Output Capture, then assign their tracks under Advanced Audio Properties. Also enable those tracks in the recording output settings.
+
+It becomes useful if one wants to:
+- isolate one application, such as game audio without browser or chat sounds
+- debug a silent or wrong source
+- build unusual routings, such as sending one source to several places
+`qpwgraph` does the same job
