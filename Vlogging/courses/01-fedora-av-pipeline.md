@@ -1,0 +1,64 @@
+---
+title: "AV Pipeline on Fedora"
+author: "Guillaume Maiano"
+orcid: "0009-0004-7782-1031"
+date: "2026-12-10"
+context: "Technical-Academic & Engineering Notes"
+host: "Terra (Fedora)" # Which physical machine I use
+# Most of the content in here is tied to my work and will mostly benefit me. If it is of use to anyone else, it's a benefit of writing it down ;)
+---
+
+# Fedora Audio/Video Capture Pipeline
+
+## 1. Codec & Hardware Acceleration Layer
+Fedora omits patent-encumbered codecs by default. Restoring full hardware-accelerated encoding and decoding requires RPM Fusion repositories and replacing `ffmpeg-free`.
+
+### Enable RPM Fusion and Swap FFmpeg
+~~~sh
+sudo dnf install \
+  https://mirrors.rpmfusion.org/free/fedora/rpmfusion-free-release-$\(rpm -E %fedora).noarch.rpm \
+  https://mirrors.rpmfusion.org/nonfree/fedora/rpmfusion-nonfree-release-$\(rpm -E %fedora).noarch.rpm
+
+sudo dnf swap ffmpeg-free ffmpeg --allowerasing
+sudo dnf install @multimedia --setopt="install_weak_deps=False" --exclude=PackageKit-gstreamer-plugin
+~~~
+
+### Encoder Verification
+Check which hardware and software encoders are exposed to FFmpeg and OBS:
+~~~sh
+ffmpeg -encoders | grep -E "nvenc|vaapi|qsv|x264"
+ffmpeg -hide_banner -h encoder=h264_nvenc
+ffmpeg -hide_banner -h encoder=h264_vaapi
+~~~
+
+* **NVIDIA (`h264_nvenc` / `hevc_nvenc`):** Requires a compatible NVIDIA GPU, proprietary driver and NVENC support. CUDA Toolkit installation is not inherently required for NVENC encoding (so NVENC sessions initialize without falling back to software `x264`).
+* **AMD / Intel (`h264_vaapi` / `hevc_vaapi`):** Relies on Mesa VA-API drivers and `/dev/dri/renderD128` permissions.
+
+~~~sh
+sudo dnf install libva-utils
+vainfo
+~~~
+
+## 2. Wayland Screen Capture & PipeWire Audio
+
+Fedora sessions run on Wayland by default, which isolates windows and monitors unless mediated through desktop portals.
+When running a Wayland session, use Screen Capture (PipeWire) in OBS.
+
+### Inspect available DRM devices
+
+```sh
+ls -l /dev/dri/
+```
+
+* **Screen Capture:** In OBS Studio, use **Screen Capture (PipeWire)** rather than X11 capture. Approve the `xdg-desktop-portal` prompt when selecting a monitor or window.
+* **Audio Routing:** PipeWire handles audio graphs on Fedora. Use `helvum` or `qpwgraph` to inspect and connect audio nodes cleanly without fighting PulseAudio compatibility shims.
+* **Track Isolation:** Separate microphone input, desktop/application audio, and mix tracks across distinct OBS audio tracks so editing does not require fighting a baked-in stereo downmix.
+
+
+## 3. Recording Format & Crash Safety
+
+* Record to **Matroska (`.mkv`)** rather than writing directly to `.mp4` during live capture. MKV is more resilient to interrupted recordings because it does not require the same finalization process as conventional MP4.
+* Enable **Automatically remux to mp4** in OBS if MP4 compatibility is needed.
+* Automatic remuxing occurs after a successful recording stop. It does not provide crash protection: if OBS crashes or the machine loses power, remuxing may never happen.
+* Retain the original MKV until the remuxed MP4 has been verified.
+
