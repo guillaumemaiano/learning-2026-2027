@@ -1,3 +1,15 @@
+---
+title: "International Cybersecurity Services and Tools"
+author: "Guillaume Maiano"
+orcid: "0009-0004-7782-1031"
+date: "2026-12-11"
+context: "Technical-Academic & Cybersecurity Notes"
+
+# Comparative research into publicly available cybersecurity services,
+# institutional resources and tools across international ecosystems.
+# Primarily personal working notes; shared for the benefit of others.
+---
+
 # Security Analyst Toolkit
 
 ## 1. Core concepts
@@ -108,3 +120,46 @@ The following resources provide additional information and practical tools.
 | :--- | :--- |
 | **Google Cybersecurity Action Team — Threat Horizons Reports** | Strategic threat intelligence and cloud security. |
 | **CISA — Free Cybersecurity Services and Tools** | Cybersecurity services, defensive tools and open-source resources. |
+
+### World Options
+
+> https://services.google.com/fh/files/blogs/gcat_threathorizons_full_sept2022.pdf
+
+##### United States
+- **CISA** — Cybersecurity and Infrastructure Security Agency.
+  - [No-Cost Cybersecurity Services and Tools](https://www.cisa.gov/resources-tools/resources/no-cost-cybersecurity-services-and-tools)
+  - [Known Exploited Vulnerabilities (KEV)](https://www.cisa.gov/known-exploited-vulnerabilities-catalog)
+  - [Cybersecurity Advisories](https://www.cisa.gov/news-events/cybersecurity-advisories)
+
+##### European Union
+- **ENISA** — European Union Agency for Cybersecurity.
+  - [Official website](https://www.enisa.europa.eu/)
+  - [European Vulnerability Database (EUVD)](https://euvd.enisa.europa.eu/)
+  - [European CSIRTs Network](https://www.enisa.europa.eu/topics/csirts-in-europe)
+  - National cybersecurity organisations directory.
+
+##### France
+- **ANSSI** — Agence nationale de la sécurité des systèmes d'information.
+  - [MesServicesCyber](https://messervices.cyber.gouv.fr/)
+  - [MonAideCyber](https://messervices.cyber.gouv.fr/services/mon-aide-cyber)
+  - [CERT-FR](https://www.cert.ssi.gouv.fr/)
+  - [ANSSI GitHub](https://github.com/ANSSI-FR)
+
+##### Other European National Organisations
+
+| Country | Organisation |
+|---|---|
+| Germany | BSI / CERT-Bund |
+| Spain | INCIBE |
+| Netherlands | NCSC-NL |
+| Luxembourg | CIRCL |
+| Finland | NCSC-FI |
+| Poland | CERT Polska |
+
+##### China
+- **CNCERT/CC** — China National Computer Network Emergency Response Technical Team / Coordination Center.
+  - [Official website](https://www.cert.org.cn/)
+- **CNVD** — China National Vulnerability Database.
+  - [Official website](https://www.cnvd.org.cn/)
+- **CNNVD** — China National Information Security Vulnerability Database.
+  - [Official website](https://www.cnnvd.org.cn/)

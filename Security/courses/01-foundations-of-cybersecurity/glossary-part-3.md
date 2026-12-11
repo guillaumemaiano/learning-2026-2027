@@ -32,4 +32,3 @@ Security frameworks: Guidelines used for building plans to help mitigate risk an
 Security governance: Practices that help support, define, and direct security efforts of an organization
 
 Sensitive personally identifiable information (SPII): A specific type of PII that falls under stricter handling guidelines
-
