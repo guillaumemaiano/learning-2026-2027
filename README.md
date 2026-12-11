@@ -9,8 +9,11 @@ Central repository for structured study notes, practical exercises, and certific
 | Track | Focus | Status |
 | :--- | :--- | :--- |
 | **[ProjectManagement](./ProjectManagement/)** | Google PM Certificate, PMI CAPM, CompTIA Project+ | In Progress |
+| **[SecurityAnalysis](./SecurityAnalysis/)** | Google Cybersecurity Certificate, threat/risk analysis | In Progress |
+| **[AI](./AI/)** | Agentic workflows, ComfyUI | Active |
+| **[Business](./Business/)** | Game development & Steam retention/monetization | Active |
+| **[Vlogging](./Vlogging/)** | Fedora AV pipeline, post-production stack, channel ops | Active |
 | **[DataAnalysis](./DataAnalysis/)** | Analytical workflows, data tooling, reporting | Planned |
-| **[SecurityAnalysis](./SecurityAnalysis/)** | IT security concepts, threat/risk analysis | Planned |
 | **[JobSearch](./JobSearch/)** | Positioning, target roles, interview prep | Active |
 
 ---
@@ -27,6 +30,31 @@ Directory layout under `ProjectManagement/knowledge/`:
 | **04. Running** | [courses/04-Running](./ProjectManagement/knowledge/courses/04-Running/) | [exercises/04-Running](./ProjectManagement/knowledge/exercises/04-Running/) | Execution, tracking KPIs, quality management, change control |
 | **05. Agile** | [courses/05-Agile](./ProjectManagement/knowledge/courses/05-Agile/) | [exercises/05-Agile](./ProjectManagement/knowledge/exercises/05-Agile/) | Scrum ceremonies, backlogs, velocity, Kanban |
 | **06. Applying** | [courses/06-Applying](./ProjectManagement/knowledge/courses/06-Applying/) | [exercises/06-Applying](./ProjectManagement/knowledge/exercises/06-Applying/) | Capstone scenarios, end-to-end artifacts, exam synthesis |
+
+---
+
+## Security Analysis Roadmap
+
+Directory layout under `SecurityAnalysis/` (see [index.md](./SecurityAnalysis/index.md)):
+
+| Module | Course Notes | Exercises & Artifacts |
+| :--- | :--- | :--- |
+| **01. Foundations of Cybersecurity** | [courses/01-foundations-of-cybersecurity](./SecurityAnalysis/courses/01-foundations-of-cybersecurity/) | [exercises/01-foundations-of-cybersecurity](./SecurityAnalysis/exercises/01-foundations-of-cybersecurity/) |
+| **02. Manage Security Risks** | [courses/02-play-it-safe-manage-security-risks](./SecurityAnalysis/courses/02-play-it-safe-manage-security-risks/) | [exercises/02-play-it-safe-manage-security-risks](./SecurityAnalysis/exercises/02-play-it-safe-manage-security-risks/) |
+| **03. Networks & Network Security** | [courses/03-connect-and-protect-networks-and-network-security](./SecurityAnalysis/courses/03-connect-and-protect-networks-and-network-security/) | [exercises/03-connect-and-protect-networks-and-network-security](./SecurityAnalysis/exercises/03-connect-and-protect-networks-and-network-security/) |
+| **04. Linux & SQL** | [courses/04-tools-of-the-trade-linux-and-sql](./SecurityAnalysis/courses/04-tools-of-the-trade-linux-and-sql/) | [exercises/04-tools-of-the-trade-linux-and-sql](./SecurityAnalysis/exercises/04-tools-of-the-trade-linux-and-sql/) |
+| **05. Assets, Threats & Vulnerabilities** | [courses/05-assets-threats-and-vulnerabilities](./SecurityAnalysis/courses/05-assets-threats-and-vulnerabilities/) | [exercises/05-assets-threats-and-vulnerabilities](./SecurityAnalysis/exercises/05-assets-threats-and-vulnerabilities/) |
+| **06. Detection & Response** | [courses/06-sound-the-alarm-detection-and-response](./SecurityAnalysis/courses/06-sound-the-alarm-detection-and-response/) | [exercises/06-sound-the-alarm-detection-and-response](./SecurityAnalysis/exercises/06-sound-the-alarm-detection-and-response/) |
+| **07. Automate Tasks with Python** | [courses/07-automate-cybersecurity-tasks-with-python](./SecurityAnalysis/courses/07-automate-cybersecurity-tasks-with-python/) | [exercises/07-automate-cybersecurity-tasks-with-python](./SecurityAnalysis/exercises/07-automate-cybersecurity-tasks-with-python/) |
+| **08. Prepare for Cybersecurity Jobs** | [courses/08-put-it-to-work-prepare-for-cybersecurity-jobs](./SecurityAnalysis/courses/08-put-it-to-work-prepare-for-cybersecurity-jobs/) | [exercises/08-put-it-to-work-prepare-for-cybersecurity-jobs](./SecurityAnalysis/exercises/08-put-it-to-work-prepare-for-cybersecurity-jobs/) |
+
+---
+
+## Other Tracks
+
+* **[AI](./AI/):** [Agentic](./AI/Agentic/) · [Comfy/notes.md](./AI/Comfy/notes.md)
+* **[Business](./Business/):** [GD/Steam/retention-monetization.md](./Business/GD/Steam/retention-monetization.md)
+* **[Vlogging](./Vlogging/):** [index.md](./Vlogging/index.md) — mirrored [courses/](./Vlogging/courses/) and [exercises/](./Vlogging/exercises/) (`01-fedora-av-pipeline.md`, `02-post-production-stack.md`, `03-channel-ops-and-assets.md`)
 
 ---
 
