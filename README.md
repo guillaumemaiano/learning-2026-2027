@@ -22,7 +22,7 @@ Central repository for structured study notes, practical exercises, and certific
 
 Directory layout under `ProjectManagement/knowledge/`:
 
-| Module | Course Notes | Exercises & Artifacts | Focus Areas |
+| Module | Course Notes | Exercises & Artifacts | Learning Focus |
 | :--- | :--- | :--- | :--- |
 | **01. Foundations** | [courses/01-Foundations](./ProjectManagement/knowledge/courses/01-Foundations/) | [exercises/01-Foundations](./ProjectManagement/knowledge/exercises/01-Foundations/) | PM roles, methodologies (Waterfall/Agile), org structures |
 | **02. Initiation** | [courses/02-Initiation](./ProjectManagement/knowledge/courses/02-Initiation/) | [exercises/02-Initiation](./ProjectManagement/knowledge/exercises/02-Initiation/) | Project charter, scope, stakeholders, RACI, OKRs |
@@ -37,16 +37,16 @@ Directory layout under `ProjectManagement/knowledge/`:
 
 Directory layout under `SecurityAnalysis/` (see [index.md](./SecurityAnalysis/index.md)):
 
-| Module | Course Notes | Exercises & Artifacts |
-| :--- | :--- | :--- |
-| **01. Foundations of Cybersecurity** | [courses/01-foundations-of-cybersecurity](./SecurityAnalysis/courses/01-foundations-of-cybersecurity/) | [exercises/01-foundations-of-cybersecurity](./SecurityAnalysis/exercises/01-foundations-of-cybersecurity/) |
-| **02. Manage Security Risks** | [courses/02-play-it-safe-manage-security-risks](./SecurityAnalysis/courses/02-play-it-safe-manage-security-risks/) | [exercises/02-play-it-safe-manage-security-risks](./SecurityAnalysis/exercises/02-play-it-safe-manage-security-risks/) |
-| **03. Networks & Network Security** | [courses/03-connect-and-protect-networks-and-network-security](./SecurityAnalysis/courses/03-connect-and-protect-networks-and-network-security/) | [exercises/03-connect-and-protect-networks-and-network-security](./SecurityAnalysis/exercises/03-connect-and-protect-networks-and-network-security/) |
-| **04. Linux & SQL** | [courses/04-tools-of-the-trade-linux-and-sql](./SecurityAnalysis/courses/04-tools-of-the-trade-linux-and-sql/) | [exercises/04-tools-of-the-trade-linux-and-sql](./SecurityAnalysis/exercises/04-tools-of-the-trade-linux-and-sql/) |
-| **05. Assets, Threats & Vulnerabilities** | [courses/05-assets-threats-and-vulnerabilities](./SecurityAnalysis/courses/05-assets-threats-and-vulnerabilities/) | [exercises/05-assets-threats-and-vulnerabilities](./SecurityAnalysis/exercises/05-assets-threats-and-vulnerabilities/) |
-| **06. Detection & Response** | [courses/06-sound-the-alarm-detection-and-response](./SecurityAnalysis/courses/06-sound-the-alarm-detection-and-response/) | [exercises/06-sound-the-alarm-detection-and-response](./SecurityAnalysis/exercises/06-sound-the-alarm-detection-and-response/) |
-| **07. Automate Tasks with Python** | [courses/07-automate-cybersecurity-tasks-with-python](./SecurityAnalysis/courses/07-automate-cybersecurity-tasks-with-python/) | [exercises/07-automate-cybersecurity-tasks-with-python](./SecurityAnalysis/exercises/07-automate-cybersecurity-tasks-with-python/) |
-| **08. Prepare for Cybersecurity Jobs** | [courses/08-put-it-to-work-prepare-for-cybersecurity-jobs](./SecurityAnalysis/courses/08-put-it-to-work-prepare-for-cybersecurity-jobs/) | [exercises/08-put-it-to-work-prepare-for-cybersecurity-jobs](./SecurityAnalysis/exercises/08-put-it-to-work-prepare-for-cybersecurity-jobs/) |
+| Module | Course Notes | Exercises & Artifacts | Learning Focus |
+| :--- | :--- | :--- | :--- |
+| **01. Foundations of Cybersecurity** | [courses/01-foundations-of-cybersecurity](./SecurityAnalysis/courses/01-foundations-of-cybersecurity/) | [exercises/01-foundations-of-cybersecurity](./SecurityAnalysis/exercises/01-foundations-of-cybersecurity/) | Security principles, the CIA triad, threat actors, security architecture, industry frameworks, compliance, privacy and ethics. |
+| **02. Manage Security Risks** | [courses/02-play-it-safe-manage-security-risks](./SecurityAnalysis/courses/02-play-it-safe-manage-security-risks/) | [exercises/02-play-it-safe-manage-security-risks](./SecurityAnalysis/exercises/02-play-it-safe-manage-security-risks/) | Risk identification and assessment, threat modelling, risk treatment, security controls, governance and risk management frameworks. |
+| **03. Networks & Network Security** | [courses/03-connect-and-protect-networks-and-network-security](./SecurityAnalysis/courses/03-connect-and-protect-networks-and-network-security/) | [exercises/03-connect-and-protect-networks-and-network-security](./SecurityAnalysis/exercises/03-connect-and-protect-networks-and-network-security/) | Network architecture, protocols, infrastructure, network traffic, common attack vectors, network threats and defensive security measures. |
+| **04. Linux & SQL** | [courses/04-tools-of-the-trade-linux-and-sql](./SecurityAnalysis/courses/04-tools-of-the-trade-linux-and-sql/) | [exercises/04-tools-of-the-trade-linux-and-sql](./SecurityAnalysis/exercises/04-tools-of-the-trade-linux-and-sql/) | Linux command-line operations, filesystem navigation, permissions, shell utilities, SQL queries and structured data investigation. |
+| **05. Assets, Threats & Vulnerabilities** | [courses/05-assets-threats-and-vulnerabilities](./SecurityAnalysis/courses/05-assets-threats-and-vulnerabilities/) | [exercises/05-assets-threats-and-vulnerabilities](./SecurityAnalysis/exercises/05-assets-threats-and-vulnerabilities/) | Asset identification and classification, threat analysis, vulnerability assessment, attack surfaces, exposure management and remediation. |
+| **06. Detection & Response** | [courses/06-sound-the-alarm-detection-and-response](./SecurityAnalysis/courses/06-sound-the-alarm-detection-and-response/) | [exercises/06-sound-the-alarm-detection-and-response](./SecurityAnalysis/exercises/06-sound-the-alarm-detection-and-response/) | Security monitoring, log analysis, intrusion detection, incident investigation, incident response procedures and escalation. |
+| **07. Automate Tasks with Python** | [courses/07-automate-cybersecurity-tasks-with-python](./SecurityAnalysis/courses/07-automate-cybersecurity-tasks-with-python/) | [exercises/07-automate-cybersecurity-tasks-with-python](./SecurityAnalysis/exercises/07-automate-cybersecurity-tasks-with-python/) | Python fundamentals, scripting, data processing, regular expressions, file handling and automation of routine security tasks. |
+| **08. Prepare for Cybersecurity Jobs** | [courses/08-put-it-to-work-prepare-for-cybersecurity-jobs](./SecurityAnalysis/courses/08-put-it-to-work-prepare-for-cybersecurity-jobs/) | [exercises/08-put-it-to-work-prepare-for-cybersecurity-jobs](./SecurityAnalysis/exercises/08-put-it-to-work-prepare-for-cybersecurity-jobs/) | Security analyst responsibilities, professional practices, communication, portfolio development, interview preparation and career readiness. |
 
 ---
 
