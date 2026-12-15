@@ -11,3 +11,21 @@ PetitPotam: Affects Windows New Technology Local Area Network (LAN) Manager (NTL
 Security logging and monitoring failures: Insufficient logging and monitoring capabilities that result in attackers exploiting vulnerabilities without the organization knowing it
 
 Server-side request forgery: Allows attackers to manipulate a server-side application into accessing and updating backend resources. It can also allow threat actors to steal data.
+
+
+##  Foundational OWASP security principles
+
+### Limiting Vulnerabilities and Access
+
+Minimize attack surface area: Reduce potential entry points and vulnerabilities by restricting access, disabling unnecessary features, and enforcing strong passwords.
+Principle of least privilege: Grant users only the minimum access level necessary for their daily tasks to limit breach impact.
+
+### Multi-Layered and Distributed Controls
+
+Defense in depth: Employ multiple overlapping security controls, such as multi-factor authentication and firewalls, to create several barriers against threats.
+Separation of duties: Divide critical responsibilities among multiple individuals to prevent fraud and misuse of system privileges.
+
+### System Usability and Remediation
+
+Keep security simple: Avoid overly complex security solutions that are difficult to manage or hinder everyday collaboration.
+Fix security issues correctly: Identify the root cause of an incident, resolve the core vulnerability, and test to confirm the fix is effective.
