@@ -60,7 +60,11 @@ Directory layout under `SecurityAnalysis/` (see [index.md](./SecurityAnalysis/in
 
 ## Conventions
 
-- **Naming:** `YY-MM-DD-topic-slug.md` or numbered sequence (`01-topic.md`) inside module folders.
+- **Naming:**
+  - Use descriptive, topic-based filenames (`attack-types.md`).
+  - Use numbered prefixes only when ordering is meaningful (`glossary-part-1.md`).
+  - Use stable names for recurring documents (`notes.md`, `log.md`).
+  - Use date prefixes (`YY-MM-DD-topic-slug.md`) for chronological entries.
 - **Courses vs. Exercises:** `courses/` holds distilled theory and exam concepts; `exercises/` holds concrete deliverables (charters, logs, schedules).
 - **Search:** Use `git grep "<term>"` from the repo root for instant cross-track lookup.
 
