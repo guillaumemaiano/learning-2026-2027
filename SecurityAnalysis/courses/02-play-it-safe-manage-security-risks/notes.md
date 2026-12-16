@@ -29,3 +29,30 @@ Separation of duties: Divide critical responsibilities among multiple individual
 
 Keep security simple: Avoid overly complex security solutions that are difficult to manage or hinder everyday collaboration.
 Fix security issues correctly: Identify the root cause of an incident, resolve the core vulnerability, and test to confirm the fix is effective.
+
+## Software
+
+### Open-Source vs. Proprietary Tools
+
+| Dimension | Open-Source Tools | Proprietary Tools |
+| :--- | :--- | :--- |
+| **Ownership & Cost** | Publicly developed and maintained; typically free to use, subject to license terms. | Owned by an individual or vendor; typically requires licensing fees (sometimes including fees for training or updates). |
+| **Source Code & Docs** | Source code and accompanying training materials are publicly accessible, allowing inspection, modification, and improvement. | Source code access and modification are restricted to the owner. |
+| **Customization & Extension** | High flexibility to tailor software and build derivative services from a shared codebase. | Limited feature customization via vendor-exposed options. |
+| **Update Cadence** | Users can patch or modify directly; fixes can be applied immediately upon identification. | Users generally wait on vendor release cycles (and occasionally pay for updates). |
+| **Security Posture** | Broad scrutiny from informed users and professionals supports rapid issue identification and remediation, though threat actors still attempt tampering. | Relies on internal vendor control and closed source; less public code inspection. |
+| **Examples Cited** | Linux, Suricata | Splunk, Google SecOps (Chronicle) SIEM tools |
+
+---
+
+### Security Misconception
+
+* **Myth:** Open-source software is inherently less effective or less secure than proprietary software.
+* **Counterpoint in text:** Mature open-source projects have become industry standards. While threat actors attempt to manipulate open-source tools, open access to source code enables rapid discovery and remediation by knowledgeable users and security professionals, making sustained malicious exploitation harder.
+
+---
+
+### Security Examples Mentioned
+
+* **Linux:** An open-source operating system (hardware-to-user interface managing hardware communication and applications) configurable via a command-line interface (CLI), with task-specific distributions/versions. (Covered further later in the certificate program.)
+* **Suricata:** An open-source network analysis and threat detection tool maintained by the Open Information Security Foundation (OISF) to remain free and publicly available. It inspects network traffic across users, hosts, and IP addresses to detect suspicious activity, generate network logs, surface threats/risks/vulnerabilities, and integrate with SIEM and other security tools across public and private sectors. (Covered further later in the program.)
