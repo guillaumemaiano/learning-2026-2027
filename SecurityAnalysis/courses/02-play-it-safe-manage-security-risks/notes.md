@@ -56,3 +56,15 @@ Fix security issues correctly: Identify the root cause of an incident, resolve t
 
 * **Linux:** An open-source operating system (hardware-to-user interface managing hardware communication and applications) configurable via a command-line interface (CLI), with task-specific distributions/versions. (Covered further later in the certificate program.)
 * **Suricata:** An open-source network analysis and threat detection tool maintained by the Open Information Security Foundation (OISF) to remain free and publicly available. It inspects network traffic across users, hosts, and IP addresses to detect suspicious activity, generate network logs, surface threats/risks/vulnerabilities, and integrate with SIEM and other security tools across public and private sectors. (Covered further later in the program.)
+
+## Playbooks
+
+Security playbooks provide standardized, step-by-step procedures that pair with SIEM alerts so teams respond consistently and accurately. Preparation reduces risk ahead of time through playbooks, staffing, tooling, and user training, while detection and analysis spot and validate suspicious events. Containment stops active damage and protects critical assets before eradication and recovery remove malicious artifacts and restore normal operations. Finally, post-incident activities capture lessons learned to improve defenses, supported by ongoing coordination for reporting and compliance.
+
+| Stage | Core Objective | Key Focus |
+| --- | --- | --- |
+| **Preparation** | Prevent & get ready | Playbooks, staffing, tooling, user training |
+| **Detection & Analysis** | Spot & validate | Alert triage, scoping, root-cause investigation |
+| **Containment** | Stop the bleeding | Isolating threats, protecting critical assets |
+| **Eradication & Recovery** | Clean & restore | Removing malicious artifacts, returning to normal ops |
+| **Post-Incident & Coordination** | Improve & comply | Lessons learned, control updates, reporting/compliance |
