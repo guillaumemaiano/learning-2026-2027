@@ -68,3 +68,14 @@ Security playbooks provide standardized, step-by-step procedures that pair with 
 | **Containment** | Stop the bleeding | Isolating threats, protecting critical assets |
 | **Eradication & Recovery** | Clean & restore | Removing malicious artifacts, returning to normal ops |
 | **Post-Incident & Coordination** | Improve & comply | Lessons learned, control updates, reporting/compliance |
+
+## Diversity
+
+Privacy engineers embed data protection, transparency, and user advocacy into emerging technologies years before launch to build lasting trust. Because interpersonal skills and genuine empathy cannot simply be taught, diverse life experiences are essential to designing equitable products for everyday people. Non-technical backgrounds such as journalism or entertainment bring valuable perspectives that strengthen risk evaluation and product decision-making. Ultimately, welcoming voices from all walks of life into STEM is vital to creating better, more responsible technology. That said, these perspectives complement rather than replace the rigorous technical expertise required to build and validate secure systems.
+
+## Playbooks and SOAR Tools
+
+* **SOAR (Security Orchestration, Automation, and Response):** Software that integrates with threat-monitoring tools (like SIEM or MDR) to automate repetitive, low-level incident response tasks.
+* **Core distinction from SIEM:** SIEM collects, correlates, and alerts on threats; SOAR executes automated actions on those alerts (orchestration + automation) to reduce manual toil.
+* **Role of playbooks:** Standard operating procedures (automated workflows or human checklists) that define the exact sequence of containment, investigation, and resolution steps.
+* **Canonical example:** Repeated failed logins → SIEM generates an alert → SOAR automatically locks the account to contain a potential intrusion → analyst follows the playbook to verify and remediate.
