@@ -79,3 +79,19 @@ A four-layer framework that helps security professionals visualize how data is o
 ### TCP/IP vs. OSI
 - Both are conceptual, layered networking guidelines used to communicate about issues and security risks.
 - **TCP/IP (4 layers)** is a simplified model that merges OSI layers (e.g., Application maps to OSI Application, Presentation, and Session); **OSI (7 layers)** provides finer-grained visual separation.
+
+### Models and Frameworks
+- The OSI model is a 7-layer standardized framework, while the TCP/IP model is a condensed 4-layer framework; both help professionals conceptualize network processes and identify where disruptions or attacks occur.
+- Organizations may prefer one framework over the other, making familiarity with both essential for security analysts.
+
+#### Upper Layers (Layers 7–5)
+- Application Layer (Layer 7): Handles direct user interaction with network applications.
+- Presentation and Session Layers (Layers 6–5): Layer 6 manages formatting, compression, and encryption, while Layer 5 establishes, maintains, and checkpoints connections between devices.
+
+> Application: HTTP/HTTPS, SMTP, DNS. Presentation: SSL.
+
+#### Lower Layers (Layers 4–1)
+- Transport and Network Layers (Layers 4–3): Layer 4 segments data and controls transfer flow, while Layer 3 routes data packets across different networks using IP addresses.
+- Data Link and Physical Layers (Layers 2–1): Layer 2 manages communication within a single local network, while Layer 1 transmits raw binary data (0s and 1s) over physical hardware.
+
+> Transport: TCP, UDP. Data Link: switches, network cards. Physical: cables, modems.
