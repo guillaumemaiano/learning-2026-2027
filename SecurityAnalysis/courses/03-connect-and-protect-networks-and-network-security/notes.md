@@ -95,3 +95,18 @@ A four-layer framework that helps security professionals visualize how data is o
 - Data Link and Physical Layers (Layers 2–1): Layer 2 manages communication within a single local network, while Layer 1 transmits raw binary data (0s and 1s) over physical hardware.
 
 > Transport: TCP, UDP. Data Link: switches, network cards. Physical: cables, modems.
+
+## Network Perimeter & Transport Security Architecture
+
+- **Firewall Categories:** Core perimeter governance leverages two primary firewall paradigms to enforce traffic policy:
+  - **Stateless Firewalls:** Rule-driven filtering layers operating on static, predefined parameters without retaining packet-level context across flows; require bidirectional rule alignment to govern both outbound and return traffic.
+  - **Stateful Firewalls:** Context-aware enforcement layers that maintain a state table to track active sessions and proactively mitigate risk, allowing unidirectional rules to automatically correlate and validate return traffic against established connections.
+- **Next-Generation Firewalls (NGFWs):** Enterprise-grade security appliances delivering elevated risk posture above stateful baselines through deep packet inspection (packet-level threat analysis with automated remediation) and intrusion prevention capabilities with real-time administrator alerting. Operate with TCP/IP application-layer visibility and application awareness—enabling policy enforcement by application rather than solely by IP/port vectors—with optional value-adds including Malware Sandboxing, Network Anti-Virus, and URL/DNS Filtering.
+- **Proxy Servers:** Intermediary boundary controls leveraging Network Address Translation (NAT) to insulate private environments from external threat surfaces:
+  - **Forward Proxies:** Mediate outbound client queries to external destinations.
+  - **Reverse Proxies:** Govern inbound external requests targeting internal services.
+  - **Policy Controls:** Select deployments support firewall-style rule sets, such as malware-domain filtering.
+- **Virtual Private Networks (VPNs) & SD-WAN Convergence:** Encryption-in-transit and IP-masking capabilities utilizing encapsulation (wrapping cleartext payloads inside encrypted packets) to enable secure, anonymized traversal across public infrastructure:
+  - **Enterprise Enablement:** Secures endpoint-to-corporate connectivity across servers, virtual machines, and business applications.
+  - **Individual Privacy:** Obfuscates PII (including IP addresses) from external servers; reputable providers pair robust encryption and controls to minimize visibility into user activity.
+  - **SD-WAN Synergy:** Organizations increasingly combine VPNs with Software-Defined Wide Area Networks (SD-WAN)—virtual WAN services optimizing secure user-to-application connectivity across distributed sites and broad geographies.
