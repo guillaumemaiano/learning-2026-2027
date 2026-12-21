@@ -47,3 +47,33 @@ Security controls are safeguards designed to mitigate risk, protect organization
 * **Data Roles & Responsibilities**
   * **Data Owner:** Determines permissions for accessing, editing, using, or deleting specific information assets.
   * **Data Custodian:** Person, organization, or system responsible for the secure handling, storage, and transport of data.
+
+> The five-stage data lifecycle (collect, store, use, archive, and destroy) helps security teams establish policies and controls that keep data secure, accessible, and recoverable, while data governance ensures privacy, accuracy, and availability across systems by assigning responsibilities to data owners (access decision-makers), data custodians (safe handling and storage), and data stewards (policy maintainers). 
+
+### Valuable data
+
+Legally protected information—including personally identifiable information (PII) and sensitive PII (SPII), which require stricter controls like need-to-know access—is governed by regulations such as HIPAA and GDPR to safeguard protected health information (PHI) and individual privacy.
+
+### Privacy and Security, the key difference nobody ever tells you about
+
+Privacy is about providing people with control over their personal information and how it's shared. Security is about protecting people’s choices and keeping their information safe from potential threats.
+
+## Privacy, Security & Compliance Overview -- 7 important ideas, the last one will shock you[^1]
+
+* **Privacy vs. Security**
+  * **Information Privacy:** Gives individuals control over how their personal data is collected, used, and shared.
+  * **Information Security (InfoSec):** Protects those choices and safeguards data from unauthorized access, misuse, or threats across all states.
+
+* **Key Regulations & Standards**
+  * **GDPR:** Grants EU residents control over their personal data; applies globally to any organization processing that data.
+  * **PCI DSS:** Secures payment card transactions against fraud.
+  * **HIPAA:** Protects patient medical records in the U.S.
+
+* **Audits vs. Assessments**
+  * **Security Audits:** Formal evaluations—typically conducted annually by internal or third-party teams—to verify compliance with policies and regulations.
+  * **Security Assessments:** Frequent internal checks (usually every 3 to 6 months) to measure system resilience against active threats.
+
+
+  ----
+
+  [^1]: oops I watched too much Youtube marketing courses
