@@ -30,3 +30,20 @@ The **NIST Cybersecurity Framework (CSF)** is a voluntary, adaptable tool design
 * **Profiles:** Custom templates used to baseline current security against industry standards.
 
 To implement it, organizations assess their current security posture and business risks, identify and prioritize gaps, and execute an actionable plan to protect vital assets.
+
+## Security Controls & Information Privacy
+
+Security controls are safeguards designed to mitigate risk, protect organizational assets, and regulate information privacy.
+
+* **Types of Security Controls**
+  * **Technical:** Automated/technology-based safeguards (e.g., encryption, authentication).
+  * **Operational:** Day-to-day human processes and execution (e.g., security training, incident response).
+  * **Managerial:** Governance frameworks establishing policies, procedures, and standards for risk reduction.
+
+* **Information Privacy & Access**
+  * **Information Privacy:** The right of individuals and organizations to control how, when, and to what extent their data is shared.
+  * **Principle of Least Privilege:** Access is restricted to only the specific permissions required for a user's role and task.
+
+* **Data Roles & Responsibilities**
+  * **Data Owner:** Determines permissions for accessing, editing, using, or deleting specific information assets.
+  * **Data Custodian:** Person, organization, or system responsible for the secure handling, storage, and transport of data.
