@@ -73,7 +73,16 @@ Privacy is about providing people with control over their personal information a
   * **Security Audits:** Formal evaluations—typically conducted annually by internal or third-party teams—to verify compliance with policies and regulations.
   * **Security Assessments:** Frequent internal checks (usually every 3 to 6 months) to measure system resilience against active threats.
 
+## Authentication, Factors & Access Security
 
+* **Purpose of Authentication:** Verifies a user's identity by matching submitted credentials against records on file; serves as the first step in the **AAA** (*Authentication, Authorization, Accounting*) framework.
+* **Authentication Factors:**
+  * **Knowledge:** Something the user knows (e.g., password, security question).
+  * **Ownership:** Something the user has (e.g., one-time passcode).
+  * **Characteristic:** Something the user is (e.g., biometric traits like fingerprint scans).
+* **Balancing Security & Convenience:**
+  * **SSO (Single Sign-On):** Consolidates multiple logins into one session to streamline access and reduce repeated sign-ins.
+  * **MFA (Multi-Factor Authentication):** Requires two or more independent credentials to strengthen security—often paired with SSO.
   ----
 
   [^1]: oops I watched too much Youtube marketing courses
