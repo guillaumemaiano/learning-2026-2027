@@ -97,6 +97,38 @@ Privacy is about providing people with control over their personal information a
 * **Combining SSO & MFA:**
   * Mitigates single-password risk while keeping entry points streamlined.
   * Delivers defense-in-depth security without sacrificing ease of access for authorized users.
+
+## Authorization, Network Security & API Tokens
+
+* **Core Authorization Principles**
+  * Determines permitted actions for an authenticated entity and enforces time-bounded access.
+  * **Separation of Duties:** Prevents misuse and lowers failure risk by ensuring no single user holds conflicting levels of control.
+
+* **Network Access & Protocols**
+  * **HTTP Basic Auth:** Transmits credentials openly across the network; insecure compared to **HTTPS**, which protects data in transit.
+  * Authorization and least-privilege rules apply across people, networks, databases, and processes based on assigned roles.
+
+* **OAuth & API Tokens**
+  * **OAuth:** Open-standard protocol enabling delegated access between applications without exposing user passwords.
+  * Uses **API tokens** (encrypted/encoded data blocks carrying identity and permission scopes) to verify authorized access
+  * Preserves existing security measures like multi-factor authentication.
+
+  ## AAA: Accounting, Sessions & Hijacking Risks
+
+  >  Authentication, Authorization, and Accounting (AAA) 
+
+* **Role of Accounting & Access Logs**
+  * Tracks who accesses a system, when, and which resources they use.
+  * Primary source for analysts to spot anomalies (e.g., failed login spikes), detect breaches, and investigate incidents.
+
+* **Sessions & Session Tracking**
+  * **Session:** Request-response sequence capturing user activity from entry to exit.
+  * Managed via a unique session ID and session cookies exchanged between client and server to avoid resending credentials on every request.
+
+* **Session Hijacking Risks**
+  * Stealing a session ID enables impersonation (**session hijacking**), risking financial/data theft and lateral movement across linked **SSO** systems.
+  * Reinforces the need for continuous log monitoring.
+
   ----
 
   [^1]: oops I watched too much Youtube marketing courses
