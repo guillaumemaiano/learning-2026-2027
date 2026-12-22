@@ -146,6 +146,46 @@ A layered security framework that reduces risk by deploying multiple overlapping
   * **Application Layer:** Embeds security controls—such as multi-factor authentication (MFA)—directly within user applications.
   * **Data Layer:** Safeguards critical assets (e.g., personally identifiable information) using controls like asset classification as data moves in and out of the environment.
 
+## Vulnerabilities, CVE & CVSS
+
+* **Vulnerabilities vs. CVE**
+  * **Vulnerability vs. Exposure:** A vulnerability is an internal system weakness; an exposure is a specific mistake/condition that threat actors can exploit.
+  * **CVE List:** Created by the MITRE Corporation; a standardized, public dictionary of known security flaws.
+
+* **CVE ID Assignment Criteria**
+  * **CNA Review:** A CVE Numbering Authority (CNA) validates that reported issues are independent, recognized security risks backed by evidence.
+  * **Scope Rule:** Must affect a single codebase or program source code to receive an official CVE ID.
+
+* **Severity Scoring (CVSS)**
+  * **NVD & CVSS:** Evaluated by the NIST National Vulnerability Database on a 0–10 scale.
+  * **Risk Thresholds:** Below 4.0 = low risk; above 9.0 = critical risk requiring immediate remediation.
+
+## OSINT (Open-Source Intelligence)
+
+* **Information vs. Intelligence:** Raw facts/data become actionable intelligence only after analysis and interpretation guide defensive decisions (e.g., prioritizing patches).
+* **Defensive Role:** Monitors public sources (forums, blogs, social media) to spot emerging threats, exposures, and control gaps before exploitation.
+* **Core Tooling**
+  * **[VirusTotal](https://www.virustotal.com):** Reputation/analysis for files, URLs, and IPs.
+  * **[Have I Been Pwned](https://haveibeenpwned.com):** Breach exposure checks for accounts/credentials.
+  * **[MITRE ATT&CK®](https://attack.mitre.org):** Adversary TTPs (tactics, techniques, and procedures) knowledge base.
+  * **[OSINT Framework](https://osintframework.com):** Directory/aggregator of open-source collection tools.
+
+## Vulnerability Assessments
+
+An internal security review that identifies flaws, supports regulatory compliance, and prioritizes fixes prior to exploitation.
+
+* **Purpose**
+  * Internally evaluates and scores weaknesses to defend systems proactively and satisfy compliance mandates.
+  * Directs limited security capacity toward the highest-risk assets.
+
+* **Discovery & Analysis**
+  * **Identification:** Automated scanners and manual checks establish a baseline inventory of vulnerabilities.
+  * **Analysis:** Reviews findings to determine root causes and sources.
+
+* **Prioritization & Remediation**
+  * **Risk Assessment:** Scores issues by likelihood of exploitation and impact severity to rank remediation order.
+  * **Remediation:** Security and IT coordinate fixes via patches, OS updates, or revised procedures.
+
   ----
 
   [^1]: oops I watched too much Youtube marketing courses
