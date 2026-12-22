@@ -129,6 +129,23 @@ Privacy is about providing people with control over their personal information a
   * Stealing a session ID enables impersonation (**session hijacking**), risking financial/data theft and lateral movement across linked **SSO** systems.
   * Reinforces the need for continuous log monitoring.
 
+## Defense in Depth (The Castle Approach)
+
+A layered security framework that reduces risk by deploying multiple overlapping barriers to protect critical assets if any single control fails.
+
+* **The Castle Approach Concept**
+  * Mirrors medieval castle defenses (moats, walls, watchtowers), using distinct layers to halt threats that breach an outer barrier.
+  * Minimizes risk by identifying vulnerabilities at each stage and applying redundant, overlapping controls.
+
+* **Outer & Network Layers**
+  * **Perimeter Layer:** Focuses on user authentication (e.g., usernames, passwords) to filter external access and admit only trusted partners.
+  * **Network Layer:** Aligns with authorization controls, deploying technologies such as network firewalls to secure traffic.
+
+* **Devices, Interfaces & Critical Assets**
+  * **Endpoint Layer:** Protects network devices with controls such as antivirus software.
+  * **Application Layer:** Embeds security controls—such as multi-factor authentication (MFA)—directly within user applications.
+  * **Data Layer:** Safeguards critical assets (e.g., personally identifiable information) using controls like asset classification as data moves in and out of the environment.
+
   ----
 
   [^1]: oops I watched too much Youtube marketing courses
