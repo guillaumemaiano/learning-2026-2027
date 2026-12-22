@@ -28,3 +28,17 @@
 * **Design & Compliance**
   * **Kerckhoff’s Principle (Security by Obscurity):** A system should remain secure even if its algorithm is public; only the key must stay secret. Custom/secret algorithms frequently fail once scrutinized.
   * **Regulatory Alignment:** Frameworks and mandates such as **FIPS 140-3** and **GDPR** govern cryptographic/data handling expectations for partner and regulatory trust.
+
+## Hashing Fundamentals, Algorithms & Password Protection
+
+* **Hashing Basics**
+  * Converts variable-size input into a fixed-size, irreversible digest to verify data integrity and authenticity.
+  * **MD5:** Early 1990s algorithm producing a 128-bit digest (32 hex characters); deprecated/vulnerable to collision attacks (distinct inputs producing the same hash).
+
+* **SHA Family (NIST)**
+  * Includes **SHA-1** (legacy/weak) and the **SHA-2** family (**SHA-224, SHA-256, SHA-384, SHA-512**).
+  * Larger digest sizes (e.g., SHA-256+) improve collision resistance and reduce spoofing/impersonation risk.
+
+* **Password Hardening & Salting**
+  * Hashing credentials avoids plaintext exposure during database breaches, but unsalted hashes remain vulnerable to precomputed lookup/rainbow tables.
+  * **Salting:** Appending a unique, random value per input prior to hashing produces distinct digests for identical passwords, defeating rainbow tables.
