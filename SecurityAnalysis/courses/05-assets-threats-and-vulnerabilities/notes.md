@@ -83,6 +83,20 @@ Privacy is about providing people with control over their personal information a
 * **Balancing Security & Convenience:**
   * **SSO (Single Sign-On):** Consolidates multiple logins into one session to streamline access and reduce repeated sign-ins.
   * **MFA (Multi-Factor Authentication):** Requires two or more independent credentials to strengthen security—often paired with SSO.
+
+## SSO, MFA & Defense-in-Depth Access
+
+* **Single Sign-On (SSO):**
+  * Consolidates multiple logins into one credential set via trusted third-party providers and encrypted tokens, using protocols such as **LDAP** (on-premises) and **SAML** (cloud).
+  * Reduces password fatigue and improves user experience, but introduces a single-point-of-failure risk if the primary credential is compromised.
+
+* **Multi-Factor Authentication (MFA):**
+  * Requires two or more distinct verification factors: **something you know** (passwords), **something you have** (one-time passcodes), or **something you are** (biometrics).
+  * Strengthens security—especially in cloud environments—by making unauthorized access harder to imitate or brute-force.
+
+* **Combining SSO & MFA:**
+  * Mitigates single-password risk while keeping entry points streamlined.
+  * Delivers defense-in-depth security without sacrificing ease of access for authorized users.
   ----
 
   [^1]: oops I watched too much Youtube marketing courses
