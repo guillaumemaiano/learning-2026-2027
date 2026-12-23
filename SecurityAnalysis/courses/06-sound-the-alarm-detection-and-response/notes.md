@@ -50,3 +50,18 @@
 * **Testing & Maintenance**
   * Regularly validated via tabletop exercises and simulations so team members know their roles.
   * Continuously reviewed to close gaps, refine procedures, and maintain regulatory compliance.
+
+  ## Incident Response Documentation
+
+* **Definition & Types**
+  * Recorded guidance and records (digital text, audio, video, or handwritten notes) tailored to organizational and legal requirements.
+  * **Common artifacts:** Playbooks, incident handler's journals, security policies, response plans, and final incident reports.
+
+* **Why It Matters**
+  * Clear, consistent, and accurate records reduce confusion and support fast, decisive action during high-stress incidents.
+  * Unclear or poorly structured documentation degrades response effectiveness.
+
+* **Common Tools**
+  * **Writing & Notes:** Google Docs, OneNote, Evernote, Notepad++.
+  * **Tracking & Capture:** Ticketing systems (e.g., Jira), spreadsheets (e.g., Google Sheets), cameras, and audio recorders.
+  * **Markdown in Version Control** hello, here I am.
