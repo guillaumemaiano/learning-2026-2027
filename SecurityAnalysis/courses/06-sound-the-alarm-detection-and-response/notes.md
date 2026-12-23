@@ -36,3 +36,17 @@
   * Highlights **On Ramps / Off Ramps** (stepping-stone roles), **Secondary Work Roles**, **Federal Core** TKS (tasks, knowledge, skills) filters, and role-to-role comparison.
   * Includes **TryCyber** hands-on micro-challenges across IR, Defensive Cybersecurity, Vulnerability Analysis, Threat Analysis, Digital Evidence Analysis, Architecture, and related tracks.
   * *Note:* Cyberspace Intelligence/Effects moved to the **DoD Cyber Workforce Framework (DCWF)**.
+
+  ## Incident Response Plans
+
+* **Purpose & Customization**
+  * Establishes formal, consistent procedures for rapid threat response and meeting regulatory reporting deadlines.
+  * Tailored to an organization's size, structure, culture, and operational needs.
+
+* **Core Elements**
+  * Step-by-step response procedures for each incident lifecycle phase.
+  * Critical reference documentation: network diagrams, logging details, asset inventories, and contact lists.
+
+* **Testing & Maintenance**
+  * Regularly validated via tabletop exercises and simulations so team members know their roles.
+  * Continuously reviewed to close gaps, refine procedures, and maintain regulatory compliance.
