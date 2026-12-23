@@ -65,3 +65,46 @@
   * **Writing & Notes:** Google Docs, OneNote, Evernote, Notepad++.
   * **Tracking & Capture:** Ticketing systems (e.g., Jira), spreadsheets (e.g., Google Sheets), cameras, and audio recorders.
   * **Markdown in Version Control** hello, here I am.
+## IDS, IPS & EDR
+
+### Capability Comparison
+
+| Capability | IDS | IPS | EDR |
+| :--- | :---: | :---: | :---: |
+| **Scope** | Network | Network | Endpoint (computers, phones, tablets) |
+| **Detects malicious activity** | ✓ | ✓ | ✓ |
+| **Logs activity** | ✓ | ✓ | ✓ |
+| **Generates alerts** | ✓ | ✓ | ✓ |
+| **Prevents intrusions** | — | ✓ | ✓ *(automated)* |
+| **Performs behavioral analysis (ML/AI)** | — | — | ✓ |
+
+### Tool Overview
+
+| Tool | Role | Key Action | Examples |
+| :--- | :--- | :--- | :--- |
+| **IDS** *(Intrusion Detection System)* | Passive monitoring | Detects and alerts; **does not block** (analyst investigates and acts) | Zeek, Suricata, Snort, Sagan |
+| **IPS** *(Intrusion Prevention System)* | Active prevention | Detects, alerts, and **blocks** traffic (e.g., updates router ACLs) | Suricata, Snort, Sagan *(dual IDS/IPS)* |
+| **EDR** *(Endpoint Detection & Response)* | Endpoint defense | Collects endpoint data, runs behavioral analysis, and **automatically stops** suspicious processes | Open EDR, Bitdefender EDR, FortiEDR |
+
+### Alert Detection Categories
+
+| Category | Malicious Activity? | Alert Triggered? | Operational Impact |
+| :--- | :---: | :---: | :--- |
+| **True Positive** | Yes | Yes | Correct detection; proceed to response |
+| **True Negative** | No | No | Normal baseline; no action needed |
+| **False Positive** | No | Yes | Wastes analyst time/resources on benign activity |
+| **False Negative** | Yes | No | **Dangerous:** real attack goes completely unnoticed |
+## Data Packets & Network Protocol Analyzers
+
+* **Data Packet Structure**
+  * Basic unit of network data: **Header** (routing details) + **Payload** (actual data) + optional **Footer** (error-checking).
+  * Packet inspection gives analysts investigation context to spot unusual traffic patterns and attacks.
+
+* **Network Protocol Analyzers**
+  * Capture binary traffic and translate it into human-readable output for monitoring and troubleshooting.
+  * **Tools:** Wireshark, tcpdump, TShark.
+  * **NIC Requirement:** Must be set to **promiscuous** or **monitoring mode** to capture all visible segment traffic.
+
+* **Packet Captures (PCAP) & Formats**
+  * Sniffing produces **pcap** files that analysts can filter (e.g., by IP address).
+  * **Capture Libraries/Formats:** **Libpcap** (Unix/Linux/macOS), **WinPcap / Npcap** (Windows), and **PCAPng** (modern format storing both packets and metadata).
