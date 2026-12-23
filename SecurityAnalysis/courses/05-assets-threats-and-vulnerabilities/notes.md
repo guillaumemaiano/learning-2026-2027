@@ -186,6 +186,120 @@ An internal security review that identifies flaws, supports regulatory complianc
   * **Risk Assessment:** Scores issues by likelihood of exploitation and impact severity to rank remediation order.
   * **Remediation:** Security and IT coordinate fixes via patches, OS updates, or revised procedures.
 
+## Attacker Mindset & Threat Simulations
+
+* **Attacker Mindset:** Treating security weaknesses like a controlled experiment—deliberately thinking like an adversary to test assumptions and refine security plans.
+* **Proactive vs. Reactive Framing:**
+  * **Proactive (Red Team):** Spends more time *planning* than executing; uses tactics like fictitious emails (phishing) to test staff awareness.
+  * **Reactive (Blue Team):** Focuses on asset discovery and relies on vulnerability scanning tools to guide remediation.
+* **Vulnerability Scanner Definition:** Software that automatically compares known CVEs against technologies on a network.
+* **Reporting Findings:** Documenting exercise results clearly for supervisors or service providers is highlighted as a core analyst skill.
+* **Reference Link:** [NIST National Vulnerability Database (NVD)](https://nvd.nist.gov/) for tracking current CVEs.
+
+## Threat Actors, Hackers, APTs & Attack Vectors
+
+* **Threat Actor Categories (by Motivation)**
+  * Any person or group (internal/external, intentional/accidental) posing a security risk.
+  * **Competitors:** Rival firms benefiting from leaked information.
+  * **State Actors:** Government intelligence agencies.
+  * **Criminal Syndicates:** Organized, profit-driven groups.
+  * **Insider Threats:** Current/former authorized users compromising assets (accidentally or maliciously).
+  * **Shadow IT:** Users operating unapproved technologies outside IT governance (e.g., personal email for work).
+
+* **Hacker Types (by Intent)**
+  * **Unauthorized (Malicious):** Commit crimes; includes low-skill **script kiddies** who rely on pre-written code.
+  * **Authorized (Ethical):** Improve security; includes internal teams, external vendors, and **bug bounty** freelancers.
+  * **Semi-Authorized:** May bend ethical/legal rules without purely malicious intent (e.g., **hacktivists** exploiting flaws for political goals or public awareness).
+
+* **Advanced Persistent Threats (APTs)**
+  * Long-term, stealthy unauthorized access—typically tied to nation-states/state-sponsored actors.
+  * Focused on surveillance and intelligence gathering targeting government, defense, finance, and telecom.
+  * Often compromise smaller private businesses first as stepping stones toward larger targets.
+
+* **Common Attack Vectors (Access Points)**
+  * **Physical:** Direct access to hardware; removable media (e.g., USB drives).
+  * **Digital / Comms:** Email (personal or work), social media platforms.
+  * **Network / Infrastructure:** On-premises wireless networks, third-party cloud services.
+  * **Third-Party:** Supply chains (vendors acting as backdoors).
+  * *Operational tie-in:* Actor profile shapes likely vectors (e.g., remote workers pose higher email risk than direct physical risk).
+
+  ## Brute Force Attacks & Defenses
+
+* **Attack Types**
+  * **Simple brute force:** Trial-and-error credential guessing.
+  * **Dictionary:** Tests wordlists/common credentials.
+  * **Reverse brute force:** One credential tested across multiple systems/accounts.
+  * **Credential stuffing:** Reuses leaked breach pairs elsewhere (**pass-the-hash** reuses stolen unsalted hashes to open sessions).
+  * **Exhaustive key search:** Brute-forcing encryption keys.
+
+* **Tools**
+  * **Aircrack-ng** (Wi-Fi), **Hashcat**, **John the Ripper**, **Ophcrack**, **THC Hydra**.
+
+* **Defenses**
+  * **MFA:** Blocks single-factor compromise.
+  * **CAPTCHA:** Challenge-response bot filter.
+  * **Hashing + salting:** Breaks rainbow/dictionary lookups.
+  * **Password policies & lockouts:** Length/complexity, rate-limiting/lockouts; reference **NIST SP 800-63B-4**.
+
+## Social Engineering
+
+* **Core Concept**
+  * Manipulates human behavior rather than technical flaws to bypass security protocols.
+  * Occurs online, in person, or over extended periods (from quick impersonation scams to long-term social media monitoring).
+
+* **Attack Stages**
+  1. **Reconnaissance:** Gather intelligence on the target.
+  2. **Pretexting:** Establish trust using disguised identities/scenarios.
+  3. **Exploitation:** Apply persuasion tactics to extract information or access.
+  4. **Exit:** Disconnect cleanly to conceal tracks.
+
+* **Defenses**
+  * **Managerial & Technical Controls:** Enforce clear policies and patch management standards (e.g., **NIST SP 800-40**).
+  * **Security Awareness:** Train staff to recognize common manipulation patterns that exploit curiosity or helpfulness.
+
+## Social Engineering Tactics & Defenses
+
+* **Core Concept:** Exploits human psychology (curiosity, generosity, excitement) rather than technical flaws to bypass security controls—making anyone from entry-level staff to executives vulnerable.
+  * *Notable example:* **2020 Twitter Hack** — attackers used phone spear phishing (*vishing*) posing as IT to compromise internal admin tools and hijack 130+ high-profile accounts.
+
+* **Common Attack Types**
+  * **Baiting:** Tempts targets into compromising security (e.g., leaving an infected USB drive to be plugged in).
+  * **Phishing:** Digital messages (typically email) tricking targets into revealing sensitive data or installing malware.
+  * **Quid pro quo:** Variant of baiting promising a reward/benefit in exchange for access, info, or money (e.g., fake bank rep offering a lower credit card rate for account details).
+  * **Tailgating (Piggybacking):** Unauthorized person follows an authorized person into a restricted physical area.
+  * **Watering hole:** Compromising a legitimate website frequented by a target group to deliver malware (e.g., the **Holy Water** campaign disclosed in 2020, which infected religious, charity, and volunteer sites with malicious scripts posing as Adobe Flash updates).
+
+* **Awareness & Training Focus**
+  * **Scrutinize communications:** Check sender names, email addresses, and spelling errors on unexpected messages.
+  * **Limit public oversharing:** Avoid posting exploitable details on social media.
+  * **Skepticism over curiosity:** Don't click attachments, links, or ads that seem too good to be true.
+  * Extend awareness beyond employees to **customers**; analysts reinforce this by testing systems and documenting safe practices.
+
+* **Layered Technical Defenses**
+  * Firewalls, **MFA**, block lists, and email filtering reduce blast radius when a user makes a mistake.
+
+  ## Phishing: Evolution & Types
+
+* **Evolution**
+  * **1990s — Mass phishing:** Broad campaigns relying on volume (e.g., **AOL Instant Messenger / AIM** fake emails using official branding to steal billing/login info for anonymous fraudulent accounts).
+  * **Early 2000s — E-commerce & malware:** Shift toward spoofed sites (e.g., **eBay**, **PayPal** in late 2003) and delivering malware via email.
+  * **2010s+ — Targeted phishing:** Customized attacks built around familiarity (e.g., **angler phishing**—fake customer-support accounts intercepting public complaints on social media).
+
+* **Core Phishing Types**
+  * **Email phishing:** Most common; spoofed sender pretending to be a trusted entity.
+  * **Smishing:** Text-based (SMS, iMessage, WhatsApp, chat apps).
+  * **Vishing:** Voice calls or voicemails.
+  * **Spear phishing:** Targeted email attack aimed at specific roles/individuals (e.g., small business accountants).
+  * **Whaling:** Spear phishing targeting high-ranking executives.
+  * **Angler phishing:** Impersonating customer service on social media to exploit complaining users.
+
+* **Defense & Reference**
+  * No single technical fix stops phishing; combine technical filters with user awareness and training.
+
+  * **Resources:** [Google Phishing Quiz](https://phishingquiz.withgoogle.com/) | [KnowBe4](https://www.knowbe4.com/) (trend reports/resources) | [Anti-Phishing Working Group (APWG)](https://apwg.org/) (quarterly trend reports).
+
+  Also: [Phishing: Test Your Knowledge](https://www.youtube.com/watch?v=cKxugoXdapU) for a walkthrough of Google's official phishing quiz and how to spot malicious emails.
+
   ----
 
   [^1]: oops I watched too much Youtube marketing courses
