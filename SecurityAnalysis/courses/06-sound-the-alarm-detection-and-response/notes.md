@@ -169,3 +169,36 @@
 * **Host artifacts:** Endpoint evidence (e.g., malware-created filenames).
 * **Tools:** Software used in attacks (e.g., John the Ripper).
 * **TTPs:** Attacker behavior—hardest to detect (**Tactics** = high-level goals, **Techniques** = methods, **Procedures** = granular execution).
+
+### IoC Analysis Tools
+
+| Tool | URL | Description |
+| :--- | :--- | :--- |
+| **VirusTotal** | [virustotal.com](https://www.virustotal.com/) | Free (non-commercial) service to analyze suspicious files, domains, URLs, and IP addresses and check related IoCs; **all uploads are shared publicly** (avoid submitting personal data). |
+| **Jotti's malware scan** | [virusscan.jotti.org](https://virusscan.jotti.org/) | Free service scanning suspicious files across multiple AV engines; submissions are limited (up to 5 files at once, 250 MB/file) and shared with AV vendors. |
+| **urlscan.io** | [urlscan.io](https://urlscan.io/) | Free URL/website sandbox scanner generating detailed reports on page behavior, requests, and indicators. |
+| **MalwareBazaar** | [bazaar.abuse.ch](https://bazaar.abuse.ch/) | Free community repository (by abuse.ch/Spamhaus) for sharing and researching malware samples and threat intelligence. |
+
+### VirusTotal Report Sections
+
+| Section | What It Shows |
+| :--- | :--- |
+| **Vendors' ratio & Community score** | Header scores: total security vendors flagging the IoC as malicious, plus a community-input score (higher values generally indicate higher likelihood of malice). |
+| **Detection** | Individual verdicts from third-party security vendors (e.g., *malicious*, *suspicious*, *unsafe*). |
+| **Details** | Static analysis metadata: hashes, file types/sizes, headers, creation time, and first/last submission timestamps. |
+| **Relations** | Connected IoCs linked to the artifact (e.g., contacted URLs, domains, IPs, and dropped files for executables). |
+| **Behavior** | Dynamic/sandboxed execution activity: detected tactics/techniques, network traffic, registry/filesystem changes, and processes. |
+| **Community** | Comments, notes, and threat insights posted by security researchers and community members. |
+
+## Chain of Custody
+
+* **Purpose:** Tracks possession/control from collection to guarantee evidence integrity, reliability, and legal admissibility.
+* **Handling & Hashing:** Write-protect media (e.g., hard drives) and log cryptographic hashes to detect tampering.
+* **Transfer Log:** Record artifact description, date/time, handler names, and transfer reason for every handoff.
+* **Broken Chain:** Gaps, errors, or inconsistencies undermine credibility and can render evidence inadmissible in court.
+
+## Security Documentation Principles
+
+* **Know your audience:** Match depth and jargon to the reader (e.g., technical detail for a SOC manager vs. business impact for a CEO).
+* **Be concise:** State the objective upfront and use brief executive summaries so reports are skimmable and actually used.
+* **Update regularly:** Revise docs and incident response plans as threats evolve and after post-incident reviews expose process gaps.
