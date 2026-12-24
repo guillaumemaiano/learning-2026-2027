@@ -232,3 +232,37 @@ flowchart LR
   * **Hot site:** Immediately available duplicate.
   * **Warm site:** Configured, requires some setup time.
   * **Cold site:** Basic infrastructure only; requires substantial work to become operational.
+
+## Post-Incident Reviews
+
+> I compare that to Bug Reviews, but 
+
+### Module 1 — The Premise (2 min)
+* A bug review assumes a **local defect**; a post-incident review assumes **systemic coupling**—whether the failure was adversarial, logistical, or PM-driven.
+* Don't start with *"Which line/step failed?"* Start with *"Which handoff, assumption, or control failed to contain it?"*
+
+### Module 2 — What You Reuse (1 min)
+* Keep the mechanics: blameless tone, pre-sent agenda, moderator + scribe, ~2-week window, prioritized backlog.
+* **Trap:** Assuming identical ceremony means identical failure modes.
+
+### Module 3 — Running the Room Differently (3 min)
+* **Expand the roster:** Include the people who *own the dependencies*—suppliers, ops, scheduling/PM, legal/comms, security—not just the team that shipped the artifact.
+* **Separate chronology from attribution:** Lock timestamps, dependencies, and state changes before debating why a plan, buffer, or control missed.
+* **Audit all four layers:**
+  * **Prevention:** specs, buffers, contracts, configs, training.
+  * **Detection:** leading indicators, telemetry, escalation thresholds.
+  * **Response:** playbooks, decision authority, fallback routes.
+  * **Exposure:** downstream commitments, compliance, third-party blast radius.
+
+### Module 4 — Writing the Output (2 min)
+* **Top (non-technical / exec):** 5 W's, operational/financial impact, obligations, residual risk.
+* **Body/Appendix (operators):** exact timeline, evidence, blind spots, verified changes.
+* **Exit test:** If every action item is just a patch, a reroute, or a rescheduled ticket, you didn't fix the system that let it cascade.
+
+### Governance Note: "Blameless" Isn't Immunity
+
+In low-stakes software, blame is mostly social. In security—just like aviation and finance—a bad config, missed patch, or exposed secret **can** end in termination, contract loss, regulatory fines, or prosecution.
+
+* **In-scope (Blameless Track):** Reconstructing how the failure happened, where controls failed, and what must change.
+* **Out-of-scope (Escalation Tracks):** Fraud, malice, cover-ups, gross negligence, or legal/regulatory violations route to Legal, Audit, HR, or authorities.
+* **Operational rule:** Never ask the debrief to adjudicate guilt; if you need conduct findings, run them in a separate process with proper counsel and evidentiary rules.
