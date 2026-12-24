@@ -217,3 +217,18 @@ flowchart LR
     classDef step2 fill:#e7759e,stroke:#a62655,stroke-width:1.5px,color:#fffff0,font-weight:bold;
     classDef step3 fill:#c43266,stroke:#7a1c40,stroke-width:1.5px,color:#fffff0,font-weight:bold;
 ```
+
+## Business Continuity Planning (BCP)
+
+* **BCP vs. DRP**
+  * **BCP:** Documents procedures to keep business operations running during a disruption and quickly restore critical functions.
+  * **DRP (Disaster Recovery Plan):** Focuses specifically on restoring information systems after major technical or natural disasters.
+
+* **Operational Impacts**
+  * Major incidents (e.g., ransomware) can encrypt critical data and disable essential services (e.g., healthcare records).
+  * Large-scale disruptions to critical infrastructure cause legal, financial, and reputational damage, and can affect public safety or national security.
+
+* **Site Resilience Strategies** *(redundant locations for network/data center availability)*
+  * **Hot site:** Immediately available duplicate.
+  * **Warm site:** Configured, requires some setup time.
+  * **Cold site:** Basic infrastructure only; requires substantial work to become operational.
