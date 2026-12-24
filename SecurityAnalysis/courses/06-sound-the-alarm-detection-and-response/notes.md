@@ -209,31 +209,11 @@
 2. **Assign priority:** Categorize urgency and potential impact.
 3. **Collect and analyze:** Gather relevant evidence/IoCs and investigate further.
 
-<svg viewBox="0 0 680 120" width="100%" style="max-width:680px;font-family:system-ui,sans-serif" role="img" aria-label="Triage Process">
-  <defs>
-    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
-      <path d="M 0 1 L 10 5 L 0 9 z" fill="#b83b6e"/>
-    </marker>
-  </defs>
+```mermaid
+flowchart LR
+    A["1. Receive & Assess"]:::step1 --> B["2. Assign Priority"]:::step2 --> C["3. Collect & Analyze"]:::step3
 
-  <!-- Step 1 -->
-  <rect x="10" y="20" width="185" height="80" rx="8" fill="#f7c6d7" stroke="#d86a90" stroke-width="2"/>
-  <text x="102.5" y="48" text-anchor="middle" fill="#6b1d3b" font-size="11" font-weight="700" letter-spacing="0.5">STEP 1</text>
-  <text x="102.5" y="70" text-anchor="middle" fill="#4a1026" font-size="15" font-weight="700">Receive &amp; Assess</text>
-
-  <!-- Arrow 1 -> 2 -->
-  <line x1="195" y1="60" x2="238" y2="60" stroke="#b83b6e" stroke-width="2.5" marker-end="url(#arrow)"/>
-
-  <!-- Step 2 -->
-  <rect x="247" y="20" width="185" height="80" rx="8" fill="#eb8fb0" stroke="#c44572" stroke-width="2"/>
-  <text x="339.5" y="48" text-anchor="middle" fill="#fffff0" font-size="11" font-weight="700" letter-spacing="0.5">STEP 2</text>
-  <text x="339.5" y="70" text-anchor="middle" fill="#fffff0" font-size="15" font-weight="700">Assign Priority</text>
-
-  <!-- Arrow 2 -> 3 -->
-  <line x1="432" y1="60" x2="475" y2="60" stroke="#b83b6e" stroke-width="2.5" marker-end="url(#arrow)"/>
-
-  <!-- Step 3 -->
-  <rect x="484" y="20" width="185" height="80" rx="8" fill="#c43266" stroke="#8a1c44" stroke-width="2"/>
-  <text x="576.5" y="48" text-anchor="middle" fill="#fffff0" font-size="11" font-weight="700" letter-spacing="0.5">STEP 3</text>
-  <text x="576.5" y="70" text-anchor="middle" fill="#fffff0" font-size="15" font-weight="700">Collect &amp; Analyze</text>
-</svg>
+    classDef step1 fill:#f4a6c1,stroke:#c43266,stroke-width:1.5px,color:#4a1026,font-weight:bold;
+    classDef step2 fill:#e7759e,stroke:#a62655,stroke-width:1.5px,color:#fffff0,font-weight:bold;
+    classDef step3 fill:#c43266,stroke:#7a1c40,stroke-width:1.5px,color:#fffff0,font-weight:bold;
+```
