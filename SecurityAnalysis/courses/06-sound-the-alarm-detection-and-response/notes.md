@@ -108,3 +108,14 @@
 * **Packet Captures (PCAP) & Formats**
   * Sniffing produces **pcap** files that analysts can filter (e.g., by IP address).
   * **Capture Libraries/Formats:** **Libpcap** (Unix/Linux/macOS), **WinPcap / Npcap** (Windows), and **PCAPng** (modern format storing both packets and metadata).
+
+  ## CI/CD & DevOps Reading Notes
+
+* **Optimizing logs for a more effective CI/CD pipeline [Best Practices]** — [Coralogix](https://coralogix.com/blog/optimizing-logs-for-a-more-effective-ci-cd-pipeline/)
+  * Notes:
+* **Implementing AI in CI/CD Pipelines: A Practical Guide** — [Axiom.io](https://blog.axiomio.com/implementing-ai-in-ci-cd-pipelines-a-practical-guide-83466035e3c7)
+  * Notes:
+* **What is CI/CD? - Continuous Integration, Delivery, and Deployment** — [Threat Intelligence](https://www.threatintelligence.com/blog/continuous-integration-continuous-delivery)
+  * Notes:
+* **CI/CD & DevOps Pipelines: An Introduction** — [Splunk](https://www.splunk.com/en_us/blog/learn/ci-cd-devops-pipeline.html)
+  * Notes:
