@@ -127,40 +127,37 @@
 * **Indicator of Attack (IoA):** Real-time behavioral evidence indicating an active or unknown incident, focusing on methods and intent (the *why* and *how*).
   * *Example:* A process initiating a network connection (while its filename and destination IP are the **IoCs**).
 * **Pyramid of Pain (David J. Bianco):** Ranks types of IoCs by how much defensive value they provide (and how costly they are for attackers to change) to improve incident detection and response.
-
-```mermaid
-flowchart TB
-    subgraph L1 [" "]
-        direction LR
-        A1["TTPs"]:::pink --- B1["TOUGH"]:::ivory
-    end
-    subgraph L2 [" "]
-        direction LR
-        A2["Tools"]:::pink --- B2["CHALLENGING"]:::ivory
-    end
-    subgraph L3 [" "]
-        direction LR
-        A3["Network/ Host Artifacts"]:::pink --- B3["ANNOYING"]:::ivory
-    end
-    subgraph L4 [" "]
-        direction LR
-        A4["Domain Names"]:::pink --- B4["SIMPLE"]:::ivory
-    end
-    subgraph L5 [" "]
-        direction LR
-        A5["IP Addresses"]:::pink --- B5["EASY"]:::ivory
-    end
-    subgraph L6 [" "]
-        direction LR
-        A6["Hash Values"]:::pink --- B6["TRIVIAL"]:::ivory
-    end
-
-    L1 ~~~ L2 ~~~ L3 ~~~ L4 ~~~ L5 ~~~ L6
-
-    classDef pink fill:#D86A90,stroke:#B84D73,stroke-width:1px,color:#FFFFF0,font-weight:bold;
-    classDef ivory fill:#FFFFF0,stroke:#D86A90,stroke-width:1px,color:#8A2D4F,font-weight:bold;
-```
-````[cite: 1]
+<svg viewBox="0 0 640 310" width="100%" style="max-width:640px;font-family:system-ui,sans-serif" role="img" aria-label="Pyramid of Pain">
+  <defs>
+    <clipPath id="pyr">
+      <polygon points="220,12 420,298 20,298"/>
+    </clipPath>
+  </defs>
+  <g clip-path="url(#pyr)">
+    <rect x="0" y="12"  width="440" height="48" fill="#f4a6c1"/>
+    <rect x="0" y="60"  width="440" height="48" fill="#ee8eb0"/>
+    <rect x="0" y="108" width="440" height="48" fill="#e7759e"/>
+    <rect x="0" y="156" width="440" height="48" fill="#df5c8b"/>
+    <rect x="0" y="204" width="440" height="48" fill="#d44578"/>
+    <rect x="0" y="252" width="440" height="48" fill="#c43266"/>
+  </g>
+  <g fill="#fffff0" font-weight="700" font-size="14" text-anchor="middle">
+    <text x="220" y="42">TTPs</text>
+    <text x="220" y="90">Tools</text>
+    <text x="220" y="138">Network / Host</text>
+    <text x="220" y="186">Domain Names</text>
+    <text x="220" y="234">IP Addresses</text>
+    <text x="220" y="282">Hash Values</text>
+  </g>
+  <g fill="#fffff0" stroke="#c43266" stroke-width="1.5" font-weight="700" font-size="12">
+    <rect x="335" y="24"  width="115" height="24" rx="3"/><text x="392" y="41" text-anchor="middle" fill="#7a1c40" stroke="none">TOUGH</text>
+    <rect x="368" y="72"  width="145" height="24" rx="3"/><text x="440" y="89" text-anchor="middle" fill="#7a1c40" stroke="none">CHALLENGING</text>
+    <rect x="401" y="120" width="125" height="24" rx="3"/><text x="463" y="137" text-anchor="middle" fill="#7a1c40" stroke="none">ANNOYING</text>
+    <rect x="434" y="168" width="110" height="24" rx="3"/><text x="489" y="185" text-anchor="middle" fill="#7a1c40" stroke="none">SIMPLE</text>
+    <rect x="467" y="216" width="105" height="24" rx="3"/><text x="519" y="233" text-anchor="middle" fill="#7a1c40" stroke="none">EASY</text>
+    <rect x="500" y="264" width="115" height="24" rx="3"/><text x="557" y="281" text-anchor="middle" fill="#7a1c40" stroke="none">TRIVIAL</text>
+  </g>
+</svg>
 
 ## Pyramid of Pain (IoC Tiers)
 
