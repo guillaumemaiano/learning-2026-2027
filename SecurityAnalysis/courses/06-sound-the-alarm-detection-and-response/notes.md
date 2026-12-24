@@ -112,10 +112,63 @@
   ## CI/CD & DevOps Reading Notes
 
 * **Optimizing logs for a more effective CI/CD pipeline [Best Practices]** — [Coralogix](https://coralogix.com/blog/optimizing-logs-for-a-more-effective-ci-cd-pipeline/)
-  * Notes:
+
 * **Implementing AI in CI/CD Pipelines: A Practical Guide** — [Axiom.io](https://blog.axiomio.com/implementing-ai-in-ci-cd-pipelines-a-practical-guide-83466035e3c7)
-  * Notes:
+
 * **What is CI/CD? - Continuous Integration, Delivery, and Deployment** — [Threat Intelligence](https://www.threatintelligence.com/blog/continuous-integration-continuous-delivery)
-  * Notes:
+  
 * **CI/CD & DevOps Pipelines: An Introduction** — [Splunk](https://www.splunk.com/en_us/blog/learn/ci-cd-devops-pipeline.html)
-  * Notes:
+
+## Indicators of Compromise (IoC) vs. Indicators of Attack (IoA)
+
+* **Indicator of Compromise (IoC):** Post-event forensic evidence suggesting a potential incident (the *who* and *what*).
+  * *Examples:* Malware filenames, specific IP addresses contacted.
+  * *Caveat:* Not always proof of an attack—can stem from human error, malfunctions, or non-security causes.
+* **Indicator of Attack (IoA):** Real-time behavioral evidence indicating an active or unknown incident, focusing on methods and intent (the *why* and *how*).
+  * *Example:* A process initiating a network connection (while its filename and destination IP are the **IoCs**).
+* **Pyramid of Pain (David J. Bianco):** Ranks types of IoCs by how much defensive value they provide (and how costly they are for attackers to change) to improve incident detection and response.
+
+```mermaid
+flowchart TB
+    subgraph L1 [" "]
+        direction LR
+        A1["TTPs"]:::pink --- B1["TOUGH"]:::ivory
+    end
+    subgraph L2 [" "]
+        direction LR
+        A2["Tools"]:::pink --- B2["CHALLENGING"]:::ivory
+    end
+    subgraph L3 [" "]
+        direction LR
+        A3["Network/ Host Artifacts"]:::pink --- B3["ANNOYING"]:::ivory
+    end
+    subgraph L4 [" "]
+        direction LR
+        A4["Domain Names"]:::pink --- B4["SIMPLE"]:::ivory
+    end
+    subgraph L5 [" "]
+        direction LR
+        A5["IP Addresses"]:::pink --- B5["EASY"]:::ivory
+    end
+    subgraph L6 [" "]
+        direction LR
+        A6["Hash Values"]:::pink --- B6["TRIVIAL"]:::ivory
+    end
+
+    L1 ~~~ L2 ~~~ L3 ~~~ L4 ~~~ L5 ~~~ L6
+
+    classDef pink fill:#D86A90,stroke:#B84D73,stroke-width:1px,color:#FFFFF0,font-weight:bold;
+    classDef ivory fill:#FFFFF0,stroke:#D86A90,stroke-width:1px,color:#8A2D4F,font-weight:bold;
+```
+````[cite: 1]
+
+## Pyramid of Pain (IoC Tiers)
+
+* Maps IoC types to attacker "pain" (cost/difficulty to adapt when blocked); higher tiers impose the hardest disruption.
+* **Hash values:** Unique malware/file identifiers.
+* **IP addresses:** Network endpoints (e.g., `2606:50c0:8000::153`).
+* **Domain names:** Hostnames/URLs (e.g., `flyingfortressgames.com`).
+* **Network artifacts:** Protocol-level evidence (e.g., `User-Agent` strings).
+* **Host artifacts:** Endpoint evidence (e.g., malware-created filenames).
+* **Tools:** Software used in attacks (e.g., John the Ripper).
+* **TTPs:** Attacker behavior—hardest to detect (**Tactics** = high-level goals, **Techniques** = methods, **Procedures** = granular execution).
