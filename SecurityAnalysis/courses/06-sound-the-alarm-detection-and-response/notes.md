@@ -266,3 +266,17 @@ In low-stakes software, blame is mostly social. In security—just like aviation
 * **In-scope (Blameless Track):** Reconstructing how the failure happened, where controls failed, and what must change.
 * **Out-of-scope (Escalation Tracks):** Fraud, malice, cover-ups, gross negligence, or legal/regulatory violations route to Legal, Audit, HR, or authorities.
 * **Operational rule:** Never ask the debrief to adjudicate guilt; if you need conduct findings, run them in a separate process with proper counsel and evidentiary rules.
+
+## Log Management
+
+* **Fundamentals & Sources:** Captures system/network events (*who, what, when, where, why*) from network gear, OSes, applications, and security tools (e.g., AV).
+* **Lifecycle & Overlogging:** Covers collection, storage, analysis, and disposal; **overlogging** inflates storage costs, hurts performance, and buries critical signals.
+* **Retention & Integrity:** Must meet regulatory retention rules (e.g., HIPAA, FISMA, PCI DSS) and ship to **centralized/dedicated servers** to stop local tampering.
+
+## Common Log Formats
+
+* **JSON:** Lightweight key-value format (`{}` objects, `[]` arrays) favored by web and cloud services for structured parsing.
+* **Syslog:** Protocol, forwarding transport, and native Unix format combining priority, header (timestamp/host), structured data, and message.
+* **XML:** Verbose, hierarchical tag-and-attribute format common on Windows for nested event records.
+* **CSV:** Positional comma-separated rows; compact, but fragile if headers are missing or schemas drift.
+* **CEF:** Pipe-delimited (`|`) security format with fixed header fields (vendor, product, version, signature ID, name, severity), key-value extensions, and often a Syslog prefix.
