@@ -9,7 +9,7 @@
 ---
 
 ## 2. Presenter Profile & Visual Direction
-Aligned with the color palette established in `index.html` (`#001F3F` deep navy, `#B8973A` muted gold, `#F4F6F9` off-white, `#8B1E24` restrained crimson accents).
+Aligned with the color palette established in `DD_1_russian_cyber_context_strategic_culture_information_confrontation.html` (`#001F3F` deep navy, `#002654` slate navy, `#B8973A` muted gold, `#F4F6F9` off-white, `#8B1E24` restrained crimson accents).
 
 * **Presenter:** Woman in her early-to-mid 30s, polished corporate blonde (shoulder-length soft waves or sleek low bun). Natural, poised makeup; calm eye contact with the lens; minimal, purposeful hand gestures.
 * **Wardrobe:** Tailored deep navy blazer (`#001F3F` / `#002654`) over a crisp off-white silk blouse, subtle gold stud earrings and thin lapel pin or watch. No flashy patterns or distracting jewelry.
@@ -20,30 +20,30 @@ Aligned with the color palette established in `index.html` (`#001F3F` deep navy,
 ---
 
 ## 3. On-Screen Graphics System
-Use clean lower-thirds and side cards matching the dossier's visual language:
+Use clean lower-thirds and side cards matching the dossier's visual language (keep all essential graphics inside the central 9:16 safe zone):
 * **Epistemic Badges:** Small pill overlays (`FACT`, `ANALYSIS`, `DEBATE`) in muted blue/gold/crimson to signal source rigor.
-* **Source Tags:** Subtle monospace citations (`[SRC-03]`, `[SRC-08]`, etc.) in the bottom-right corner when key claims appear.
-* **Data Overlays:** Brief 3-second cutouts of your three charts (Agency Radar, 1993–2023 Doctrine Line, Info Confrontation Bar).
+* **Source Tags:** Subtle monospace citations (`[SRC-03a]`, `[SRC-03b]`, `[SRC-12a]`, `[SRC-12b]`, etc.) in the lower-third corner when key claims appear.
+* **Data Overlays:** Brief 3-second static cutouts exported from the three dossier charts (`agencyRadarChart`, `doctrineLineChart`, `frameworkBarChart`).
 
 ---
 
-## 4. Beat-by-Beat Script (~75 seconds | ~165 words)
+## 4. Beat-by-Beat Script (~75 seconds | ~162 words)
 
 | Time | Visual / Shot | Spoken Script | On-Screen Overlay |
 | :--- | :--- | :--- | :--- |
-| **0:00–0:08** | Medium close-up. Slight push-in. Presenter looks directly into lens. | "Most cybersecurity courses start with malware. When it comes to Russia, that’s the wrong starting point." | Title card: **DD-01: Russian Strategic Culture** |
-| **0:08–0:22** | Cut to slight angle + subtle side graphic showing 3 concepts. | "Moscow doesn't treat cyber as a standalone tech discipline. It digitizes a century of intelligence tradecraft: *maskirovka*, active measures, and reflexive control." | `FACT / ANALYSIS` • **Maskirovka • Active Measures • Reflexive Control** `[SRC-01] [SRC-08]` |
-| **0:22–0:36** | Presenter centered; quick B-roll flash of your **Agency Radar** chart. | "Instead of one unified cyber command, Russia runs competing heirs to the KGB—FSB, SVR, and GRU—backed by deniable proxies to stay below the threshold of open war." | Lower-third: **FSB • SVR • GRU • Proxies** `[SRC-07] [SRC-12]` |
-| **0:36–0:51** | Presenter speaking smoothly; overlay of **1993–2023 Doctrine** line chart. | "Since 1997, official doctrine has moved information confrontation straight into military security—fusing technical attacks with psychological influence." | **1997–2023 Doctrinal Shift** `[SRC-03] [SRC-05]` |
-| **0:51–1:04** | Close-up, slightly slower pacing. Calm, credible expression. | "Separating hard fact from scholarly debate matters here. Even labels like the 'Gerasimov Doctrine' have been formally recanted." | Badge: `DEBATE` • **Recanted Myth** `[SRC-15]` |
-| **1:04–1:15** | Medium shot, clean hold before fade to navy end card. | "Before reading a single packet capture, understand the doctrine behind it. Explore the full sourced dossier in Module DD-01." | End card: **Russian Cyber Context — Module DD-01** (`[SRC-01]` to `[SRC-15]`) |
+| **0:00–0:09** | Medium close-up, slight push-in. Center-safe framing for 9:16 crops. | "Most cybersecurity courses start with malware. When it comes to Russia, that’s the wrong starting point." | Title card: **DD-01: Russian Strategic Culture** |
+| **0:09–0:24** | Slight angle shift + concise side card in center-safe zone. | "Moscow doesn't treat cyber as an isolated tech discipline. It digitizes intelligence tradecraft—*maskirovka*, active measures, and reflexive control—to shape decisions below open war." | `FACT / ANALYSIS` • **Maskirovka • Reflexive Control** `[SRC-01] [SRC-08] [SRC-11]` |
+| **0:24–0:39** | Presenter centered; 3-second B-roll cutout of **`agencyRadarChart`**. | "Instead of one unified cyber command, Russia runs competing heirs to the KGB—FSB, SVR, and GRU—backed by deniable proxies to preserve plausible deniability." | Lower-third: **FSB • SVR • GRU • Proxies** `[SRC-07] [SRC-12a] [SRC-12b]` |
+| **0:39–0:54** | Cutout of **`doctrineLineChart`** (`1993 FPC`–`2023 FPC`), then back to presenter. | "From 1993 to 2023, doctrine moved information confrontation into military security, fusing technical intrusions with psychological influence and civilizational framing." | **1993–2023 Doctrinal Arc** `[SRC-03a] [SRC-03b] [SRC-05] [SRC-06]` |
+| **0:54–1:06** | Close-up, measured pause before the recantation line. Calm, credible expression. | "Separating hard fact from scholarly debate matters here. Even the 'Gerasimov Doctrine' label was formally recanted by the writer who coined it." | Badge: `DEBATE` • **Recanted Label** `[SRC-15]` |
+| **1:06–1:15** | Medium shot, clean hold before fade to navy end card. | "Read the doctrine before the packet capture. Explore the full sourced dossier in Module DD-01." | End card: **Russian Cyber Context — Module DD-01** (`[SRC-01]`–`[SRC-15]`, incl. `[SRC-03a/b]`, `[SRC-12a/b]`) |
 
 ---
 
 ## 5. Ready-to-Use AI Generation Prompts
 
 ### Visual / Keyframe Prompt (for Midjourney / Flux / Runway / Kling)
-> Editorial corporate portrait frame of a poised blonde woman in her early 30s presenting a geopolitical briefing, wearing a tailored deep navy blazer over an off-white silk blouse and subtle gold stud earrings, shoulder-length softly styled hair, standing in a sleek minimalist briefing room with dark navy acoustic panels and softly blurred architectural glass, soft directional studio lighting, subtle rim light, calm confident eye contact, 50mm lens, photorealistic, restrained institutional color palette (deep navy, off-white, muted brass gold), 16:9 composition, ample negative space on the right for infographic overlays.
+> Editorial corporate portrait frame of a poised blonde woman in her early 30s presenting a geopolitical briefing, wearing a tailored deep navy blazer over an off-white silk blouse and subtle gold stud earrings, shoulder-length softly styled hair, standing in a sleek minimalist briefing room with dark navy acoustic panels and softly blurred architectural glass, soft directional studio lighting, subtle rim light, calm confident eye contact, 50mm lens, photorealistic, restrained institutional color palette (deep navy, off-white, muted brass gold), 16:9 composition, centered subject with clean headroom and balanced breathing room on both sides for 9:16 and 16:9 safe-zone overlays.
 
 ### Motion / Delivery Prompt (for Video Generation / Avatar Direction)
 > Subtle, natural presenter delivery at a measured executive pace. Slight head nod for emphasis on key terms, minimal composed hand gestures below chest level, steady eye contact with the camera, very slow subtle camera push-in, zero exaggerated facial expressions, realistic blinking and breathing.
