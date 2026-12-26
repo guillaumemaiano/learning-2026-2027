@@ -1,0 +1,864 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>DD-01 — Russian Strategic Culture &amp; Information Confrontation</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+  <style>
+    .chart-container {
+      position: relative;
+      width: 100%;
+      max-width: 640px;
+      margin-left: auto;
+      margin-right: auto;
+      height: 300px;
+      max-height: 400px;
+    }
+    @media (min-width: 768px) {
+      .chart-container {
+        height: 340px;
+      }
+    }
+    .src-tag {
+      display: inline-block;
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      font-size: 0.7rem;
+      font-weight: 600;
+      padding: 0.05rem 0.35rem;
+      border-radius: 0.25rem;
+      background-color: #E2E8F0;
+      color: #002654;
+      border: 1px solid #CBD5E1;
+      text-decoration: none;
+      vertical-align: baseline;
+    }
+    .src-tag:hover {
+      background-color: #002654;
+      color: #FFFFFF;
+      border-color: #002654;
+    }
+    .badge-fact {
+      background-color: #E6F0FA;
+      color: #002654;
+      border: 1px solid #93B8E0;
+    }
+    .badge-analysis {
+      background-color: #FBF6E9;
+      color: #7A5C12;
+      border: 1px solid #E2C87B;
+    }
+    .badge-debate {
+      background-color: #FBEAEA;
+      color: #8B1E24;
+      border: 1px solid #DDA5A8;
+    }
+  </style>
+</head>
+<body class="bg-[#F4F6F9] text-[#1A2433] font-sans antialiased selection:bg-[#002654] selection:text-white">
+
+  <nav class="sticky top-0 z-50 bg-[#001F3F] text-white border-b-2 border-[#B8973A] shadow-md">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-14 flex items-center justify-between">
+      <div class="flex items-center gap-3">
+        <span class="inline-block w-2.5 h-6 bg-[#B8973A]"></span>
+        <span class="font-bold tracking-wide text-sm uppercase">DD-01 &bull; Russian Cyber Context</span>
+      </div>
+      <div class="hidden md:flex items-center gap-5 text-xs font-semibold uppercase tracking-wider text-slate-200">
+        <a href="#overview" class="hover:text-[#D4B45A] transition">Overview</a>
+        <a href="#legacy" class="hover:text-[#D4B45A] transition">Soviet Legacy</a>
+        <a href="#agencies" class="hover:text-[#D4B45A] transition">Agencies</a>
+        <a href="#doctrine" class="hover:text-[#D4B45A] transition">Doctrine 1993–2023</a>
+        <a href="#pillars" class="hover:text-[#D4B45A] transition">Info Confrontation</a>
+        <a href="#debates" class="hover:text-[#D4B45A] transition">Debates</a>
+        <a href="#sources" class="hover:text-[#D4B45A] transition text-[#D4B45A]">Sources</a>
+      </div>
+    </div>
+  </nav>
+
+  <header id="overview" class="bg-gradient-to-br from-[#001A35] via-[#002654] to-[#163A66] text-white border-b border-[#B8973A]/60">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 sm:py-16">
+      <div class="flex flex-wrap items-center gap-2 mb-4">
+        <span class="px-2.5 py-0.5 text-[11px] font-bold uppercase tracking-widest border border-[#B8973A] text-[#E6CD82]">
+          Module DD-01 &bull; Research Dossier
+        </span>
+        <span class="px-2.5 py-0.5 text-[11px] font-semibold uppercase tracking-wider bg-white/10 text-slate-200">
+          Traceability Enabled: Fact / Analysis / Uncertainty
+        </span>
+      </div>
+      <h1 class="text-3xl sm:text-4xl lg:text-5xl font-bold tracking-tight leading-tight max-w-4xl">
+        Russian Strategic Culture &amp; <span class="text-[#D4B45A]">Information Confrontation</span>
+      </h1>
+      <p class="mt-4 text-base sm:text-lg text-slate-200 max-w-3xl leading-relaxed">
+        Russian cyber operations are not a standalone technical discipline modeled on Western cybersecurity frameworks.
+        They are operational instruments embedded in centuries-old strategic assumptions (<em>derzhavnost</em>),
+        Soviet intelligence tradecraft, and a permanent doctrine of <em>informatsionnoye protivoborstvo</em>
+        that fuses technical operations with psychological influence to protect domestic regime survival and coerce adversaries below the threshold of open war.
+      </p>
+
+      <div class="mt-8 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
+        <div class="bg-white/10 backdrop-blur border-l-4 border-[#B8973A] p-4 rounded-r">
+          <div class="text-2xl font-bold text-white">1997–2023</div>
+          <div class="mt-1 text-xs font-bold uppercase tracking-wider text-[#E6CD82]">Doctrinal Securitization</div>
+          <p class="mt-1.5 text-xs text-slate-200 leading-snug">
+            From first naming information as a danger (1997 NSC) to military security integration (2021 NSS) and civilizational framing (2023 FPC).
+            <a href="#src-03" class="text-[#E6CD82] underline font-mono">[SRC-03]</a>
+            <a href="#src-06" class="text-[#E6CD82] underline font-mono">[SRC-06]</a>
+          </p>
+        </div>
+        <div class="bg-white/10 backdrop-blur border-l-4 border-[#C83737] p-4 rounded-r">
+          <div class="text-2xl font-bold text-white">450+</div>
+          <div class="mt-1 text-xs font-bold uppercase tracking-wider text-slate-100">U.S. Military Computers</div>
+          <p class="mt-1.5 text-xs text-slate-200 leading-snug">
+            Breached in the 1986–1989 <em>Cuckoo's Egg</em> KGB-directed intrusion, demonstrating asymmetric cyber espionage before the USSR fell.
+            <a href="#src-01" class="text-[#E6CD82] underline font-mono">[SRC-01]</a>
+          </p>
+        </div>
+        <div class="bg-white/10 backdrop-blur border-l-4 border-[#4A7FB5] p-4 rounded-r">
+          <div class="text-2xl font-bold text-white">25M+</div>
+          <div class="mt-1 text-xs font-bold uppercase tracking-wider text-slate-100">Post-Soviet Compatriots</div>
+          <p class="mt-1.5 text-xs text-slate-200 leading-snug">
+            Ethnic Russians outside Russia after December 1991, shaping <em>blizhneye zarubezhye</em> ("near abroad") policy and passportization.
+            <a href="#src-02" class="text-[#E6CD82] underline font-mono">[SRC-02]</a>
+          </p>
+        </div>
+        <div class="bg-white/10 backdrop-blur border-l-4 border-[#E2E8F0] p-4 rounded-r">
+          <div class="text-2xl font-bold text-white">Permanent</div>
+          <div class="mt-1 text-xs font-bold uppercase tracking-wider text-slate-100">Continuum of Conflict</div>
+          <p class="mt-1.5 text-xs text-slate-200 leading-snug">
+            No sharp peace/war boundary: Russian doctrine treats technical and psychological confrontation as continuous across all phases.
+            <a href="#src-08" class="text-[#E6CD82] underline font-mono">[SRC-08]</a>
+          </p>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-10 space-y-14">
+
+    <section class="bg-white border border-slate-300 rounded p-4 flex flex-wrap items-center justify-between gap-4 text-xs">
+      <div class="font-bold uppercase tracking-wider text-[#002654]">Epistemic Classification Legend</div>
+      <div class="flex flex-wrap items-center gap-3">
+        <span class="px-2 py-0.5 rounded font-semibold badge-fact">FACT — Documented event, decree, or primary text</span>
+        <span class="px-2 py-0.5 rounded font-semibold badge-analysis">ANALYSIS — Scholarly or institutional synthesis</span>
+        <span class="px-2 py-0.5 rounded font-semibold badge-debate">DEBATE / UNCERTAINTY — Contested attribution or interpretation</span>
+      </div>
+    </section>
+
+    <section id="legacy" class="space-y-6">
+      <div class="border-b-2 border-[#002654] pb-2">
+        <h2 class="text-2xl font-bold text-[#002654]">1. Soviet Intelligence Legacy &amp; Operational Art</h2>
+        <p class="mt-2 text-sm text-slate-700 max-w-4xl leading-relaxed">
+          Rather than inventing a standalone theory of cyberwar, post-Soviet intelligence services digitized long-standing practices of deception, covert political warfare, and perception management. Three interlocking concepts—<em>maskirovka</em>, active measures, and reflexive control—continue to govern how Moscow plans and masks cyber campaigns.
+          <span class="px-1.5 py-0.5 rounded text-[11px] font-semibold badge-analysis ml-1">ANALYSIS</span>
+          <a href="#src-01" class="src-tag">[SRC-01]</a>
+          <a href="#src-08" class="src-tag">[SRC-08]</a>
+        </p>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-5">
+        <article class="bg-white border border-slate-300 border-t-4 border-t-[#002654] rounded p-5 shadow-sm flex flex-col">
+          <div class="flex items-center justify-between mb-2">
+            <span class="text-[11px] font-bold uppercase tracking-wider text-[#002654]">Concept 01</span>
+            <span class="px-1.5 py-0.5 rounded text-[10px] font-semibold badge-fact">FACT</span>
+          </div>
+          <h3 class="text-lg font-bold text-[#001F3F]">Maskirovka (Deception)</h3>
+          <p class="mt-2 text-sm text-slate-700 leading-relaxed flex-1">
+            Military measures designed to conceal true targets, simulate false ones, and manipulate adversary perceptions to achieve surprise. Combines concealment, simulation, diversion, and disinformation.
+          </p>
+          <div class="mt-4 pt-3 border-t border-slate-200 text-xs text-slate-600 space-y-1">
+            <div><strong class="text-[#002654]">Application:</strong> Covert deployment and distraction cover during 2014 Sochi Olympics / Crimea.</div>
+            <div><strong class="text-[#002654]">Sources:</strong> <a href="#src-08" class="src-tag">[SRC-08]</a> <a href="#src-09" class="src-tag">[SRC-09]</a></div>
+          </div>
+        </article>
+
+        <article class="bg-white border border-slate-300 border-t-4 border-t-[#B8973A] rounded p-5 shadow-sm flex flex-col">
+          <div class="flex items-center justify-between mb-2">
+            <span class="text-[11px] font-bold uppercase tracking-wider text-[#7A5C12]">Concept 02</span>
+            <span class="px-1.5 py-0.5 rounded text-[10px] font-semibold badge-fact">FACT</span>
+          </div>
+          <h3 class="text-lg font-bold text-[#001F3F]">Active Measures</h3>
+          <p class="mt-2 text-sm text-slate-700 leading-relaxed flex-1">
+            Clandestine intelligence operations (<em>aktivnye meropriyatiya</em>) using agents of influence, forged documents, and <em>dezinformatsiya</em> (mixing falsehoods with credible facts) to shift foreign policies.
+          </p>
+          <div class="mt-4 pt-3 border-t border-slate-200 text-xs text-slate-600 space-y-1">
+            <div><strong class="text-[#002654]">Scope note:</strong> Narrower than broader "hostile measures" (which include overt diplomacy &amp; sabotage).</div>
+            <div><strong class="text-[#002654]">Sources:</strong> <a href="#src-01" class="src-tag">[SRC-01]</a> <a href="#src-10" class="src-tag">[SRC-10]</a></div>
+          </div>
+        </article>
+
+        <article class="bg-white border border-slate-300 border-t-4 border-t-[#8B1E24] rounded p-5 shadow-sm flex flex-col">
+          <div class="flex items-center justify-between mb-2">
+            <span class="text-[11px] font-bold uppercase tracking-wider text-[#8B1E24]">Concept 03</span>
+            <span class="px-1.5 py-0.5 rounded text-[10px] font-semibold badge-analysis">ANALYSIS</span>
+          </div>
+          <h3 class="text-lg font-bold text-[#001F3F]">Reflexive Control</h3>
+          <p class="mt-2 text-sm text-slate-700 leading-relaxed flex-1">
+            A perception-management mechanism conveying specially prepared information so an opponent voluntarily makes a predetermined decision favorable to Moscow.
+          </p>
+          <div class="mt-4 pt-3 border-t border-slate-200 text-xs text-slate-600 space-y-1">
+            <div><strong class="text-[#002654]">Elements:</strong> Power pressure, <em>dezinformatsiya</em>, altering decision algorithm, time pressure.</div>
+            <div><strong class="text-[#002654]">Sources:</strong> <a href="#src-08" class="src-tag">[SRC-08]</a> <a href="#src-11" class="src-tag">[SRC-11]</a></div>
+          </div>
+        </article>
+      </div>
+
+      <div class="bg-white border border-slate-300 rounded p-5 shadow-sm">
+        <div class="flex flex-wrap items-center justify-between gap-2 mb-4">
+          <h3 class="text-sm font-bold uppercase tracking-wider text-[#002654]">Operational Flow: From Strategic Intent to Cognitive Effect</h3>
+          <span class="text-xs text-slate-500">Synthesized from <a href="#src-08" class="src-tag">[SRC-08]</a> <a href="#src-11" class="src-tag">[SRC-11]</a></span>
+        </div>
+        <div class="grid grid-cols-1 md:grid-cols-5 gap-3 items-stretch">
+          <div class="bg-[#F4F6F9] border border-[#002654]/40 rounded p-4 text-center flex flex-col justify-center">
+            <div class="text-base font-bold text-[#002654]">Phase 1</div>
+            <div class="text-xs font-bold text-[#001F3F] mt-1">Strategic Objective</div>
+            <div class="text-[11px] text-slate-600 mt-1">Regime security, deterrence, or NATO cohesion erosion</div>
+          </div>
+          <div class="flex items-center justify-center text-[#B8973A] font-bold text-xl rotate-90 md:rotate-0">&#10140;</div>
+          <div class="bg-[#F4F6F9] border border-[#B8973A] rounded p-4 text-center flex flex-col justify-center">
+            <div class="text-base font-bold text-[#7A5C12]">Phase 2</div>
+            <div class="text-xs font-bold text-[#001F3F] mt-1">Dual-Track Execution</div>
+            <div class="text-[11px] text-slate-600 mt-1">Technical intrusions + Proxy / Media amplification</div>
+          </div>
+          <div class="flex items-center justify-center text-[#B8973A] font-bold text-xl rotate-90 md:rotate-0">&#10140;</div>
+          <div class="bg-[#F4F6F9] border border-[#8B1E24]/60 rounded p-4 text-center flex flex-col justify-center">
+            <div class="text-base font-bold text-[#8B1E24]">Phase 3</div>
+            <div class="text-xs font-bold text-[#001F3F] mt-1">Cognitive Outcome</div>
+            <div class="text-[11px] text-slate-600 mt-1">Reflexive control, hesitation, or policy concessions</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="agencies" class="space-y-6">
+      <div class="border-b-2 border-[#002654] pb-2">
+        <h2 class="text-2xl font-bold text-[#002654]">2. Post-1991 Intelligence Architecture &amp; Outsourcing</h2>
+        <p class="mt-2 text-sm text-slate-700 max-w-4xl leading-relaxed">
+          Instead of a single unified cyber command on the Western model, Russia maintains competing security agencies rooted in Soviet lineages. Post-2022 assessments distinguish <strong class="text-[#001F3F]">operational continuity</strong> (FSB, SVR) from <strong class="text-[#001F3F]">operational transformation</strong> (GRU supporting kinetic warfare), supplemented by deniable proxy actors.
+          <span class="px-1.5 py-0.5 rounded text-[11px] font-semibold badge-analysis ml-1">ANALYSIS</span>
+          <a href="#src-07" class="src-tag">[SRC-07]</a>
+          <a href="#src-12" class="src-tag">[SRC-12]</a>
+        </p>
+      </div>
+
+      <div class="grid grid-cols-1 lg:grid-cols-2 gap-6 items-start">
+        <div class="space-y-3">
+          <div class="bg-white border border-slate-300 border-l-4 border-l-[#002654] rounded p-4 shadow-sm">
+            <div class="flex items-center justify-between gap-2">
+              <h3 class="text-base font-bold text-[#001F3F]">FSB (Federal Security Service)</h3>
+              <div class="flex items-center gap-1.5">
+                <span class="px-1.5 py-0.5 rounded text-[10px] font-semibold badge-fact">FACT</span>
+                <a href="#src-07" class="src-tag">[SRC-07]</a>
+              </div>
+            </div>
+            <p class="mt-1.5 text-xs text-slate-700 leading-relaxed">
+              Domestic KGB heir; absorbed signals intelligence (<strong>FAPSI</strong>) in 2003. Operates the Information Security Centre at Lubyanka Square, bridging domestic internet surveillance and foreign espionage.
+            </p>
+          </div>
+
+          <div class="bg-white border border-slate-300 border-l-4 border-l-[#B8973A] rounded p-4 shadow-sm">
+            <div class="flex items-center justify-between gap-2">
+              <h3 class="text-base font-bold text-[#001F3F]">SVR (Foreign Intelligence Service)</h3>
+              <div class="flex items-center gap-1.5">
+                <span class="px-1.5 py-0.5 rounded text-[10px] font-semibold badge-debate">DEBATE</span>
+                <a href="#src-12" class="src-tag">[SRC-12]</a>
+              </div>
+            </div>
+            <p class="mt-1.5 text-xs text-slate-700 leading-relaxed">
+              Foreign intelligence heir focused on low-noise, long-term strategic espionage. Commonly linked to <strong>APT29</strong> (Cozy Bear), though one intelligence assessment describes APT29 as jointly operated by SVR and FSB.
+            </p>
+          </div>
+
+          <div class="bg-white border border-slate-300 border-l-4 border-l-[#8B1E24] rounded p-4 shadow-sm">
+            <div class="flex items-center justify-between gap-2">
+              <h3 class="text-base font-bold text-[#001F3F]">GRU / GU (Military Intelligence)</h3>
+              <div class="flex items-center gap-1.5">
+                <span class="px-1.5 py-0.5 rounded text-[10px] font-semibold badge-fact">FACT</span>
+                <a href="#src-12" class="src-tag">[SRC-12]</a>
+              </div>
+            </div>
+            <p class="mt-1.5 text-xs text-slate-700 leading-relaxed">
+              Not tasked with domestic repression. Operates <strong>Unit 26165</strong> (APT28 / Fancy Bear) and <strong>Unit 74455</strong> (Sandworm) for disruptive and destructive operations enabling kinetic military forces.
+            </p>
+          </div>
+
+          <div class="bg-white border border-slate-300 border-l-4 border-l-[#4A7FB5] rounded p-4 shadow-sm">
+            <div class="flex items-center justify-between gap-2">
+              <h3 class="text-base font-bold text-[#001F3F]">Proxies &amp; "Patriotic Hackers"</h3>
+              <div class="flex items-center gap-1.5">
+                <span class="px-1.5 py-0.5 rounded text-[10px] font-semibold badge-analysis">ANALYSIS</span>
+                <a href="#src-09" class="src-tag">[SRC-09]</a>
+              </div>
+            </div>
+            <p class="mt-1.5 text-xs text-slate-700 leading-relaxed">
+              Informal actors such as <em>Nashi</em> (2007 Estonia DDoS), <em>CyberBerkut</em>, and the Internet Research Agency preserve plausible deniability and keep reprisals below escalation thresholds.
+            </p>
+          </div>
+        </div>
+
+        <div class="bg-white border border-slate-300 rounded p-5 shadow-sm flex flex-col">
+          <div class="flex items-start justify-between gap-2">
+            <div>
+              <h3 class="text-sm font-bold uppercase tracking-wider text-[#002654]">Functional Mandate Profile by Actor</h3>
+              <p class="text-xs text-slate-500 mt-0.5">Qualitative synthesis (0 = minimal focus, 100 = core mandate). <span class="font-semibold text-[#7A5C12]">Illustrative analytical scale — not raw quantitative data.</span></p>
+            </div>
+            <a href="#src-07" class="src-tag shrink-0">[SRC-07]</a>
+          </div>
+          <div class="chart-container mt-3">
+            <canvas id="agencyRadarChart"></canvas>
+          </div>
+          <div class="mt-3 text-xs text-slate-700 bg-[#F4F6F9] rounded p-3 border border-slate-200">
+            <strong class="text-[#002654]">Source Note:</strong> Profile derived from institutional mandate comparisons in <a href="#src-07" class="src-tag">[SRC-07]</a> and <a href="#src-12" class="src-tag">[SRC-12]</a>.
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="doctrine" class="space-y-6">
+      <div class="border-b-2 border-[#002654] pb-2">
+        <h2 class="text-2xl font-bold text-[#002654]">3. Doctrinal Evolution (1993–2023)</h2>
+        <p class="mt-2 text-sm text-slate-700 max-w-4xl leading-relaxed">
+          Official Russian security documents trace a clear three-decade arc from early post-Cold War engagement toward explicit great-power competition, civilizational identity, and the full securitization of the information environment.
+          <span class="px-1.5 py-0.5 rounded text-[11px] font-semibold badge-fact ml-1">FACT</span>
+          <a href="#src-03" class="src-tag">[SRC-03]</a>
+          <a href="#src-04" class="src-tag">[SRC-04]</a>
+          <a href="#src-05" class="src-tag">[SRC-05]</a>
+          <a href="#src-06" class="src-tag">[SRC-06]</a>
+        </p>
+      </div>
+
+      <div class="grid grid-cols-1 lg:grid-cols-2 gap-6 items-start">
+        <div class="bg-white border border-slate-300 rounded p-5 shadow-sm">
+          <div class="flex items-start justify-between gap-2">
+            <div>
+              <h3 class="text-sm font-bold uppercase tracking-wider text-[#002654]">Trajectory of Information Securitization</h3>
+              <p class="text-xs text-slate-500 mt-0.5"><span class="font-semibold text-[#7A5C12]">Illustrative ordinal index (0–100)</span> charting increasing doctrinal centrality across official primary texts.</p>
+            </div>
+            <a href="#src-03" class="src-tag shrink-0">[SRC-03]</a>
+          </div>
+          <div class="chart-container mt-3">
+            <canvas id="doctrineLineChart"></canvas>
+          </div>
+          <div class="mt-3 text-xs text-slate-700 bg-[#F4F6F9] rounded p-3 border border-slate-200">
+            <strong class="text-[#002654]">Why this matters:</strong> Moving information confrontation into the military security section (2021 NSS §57.10) signals formal integration into defense planning rather than purely civil law enforcement.
+            <a href="#src-05" class="src-tag">[SRC-05]</a>
+          </div>
+        </div>
+
+        <div class="bg-white border border-slate-300 rounded p-5 shadow-sm">
+          <h3 class="text-sm font-bold uppercase tracking-wider text-[#002654] mb-4">Documented Doctrinal Milestones</h3>
+          <div class="relative space-y-4 pl-8">
+            <div class="absolute left-2.5 top-2 bottom-2 w-0.5 bg-[#002654]/30"></div>
+
+            <div class="relative">
+              <span class="absolute -left-[25px] top-1.5 w-3 h-3 rounded-full bg-[#4A7FB5] ring-2 ring-white"></span>
+              <div class="flex items-center justify-between gap-2">
+                <span class="text-xs font-bold text-[#002654]">1997 &bull; National Security Concept</span>
+                <a href="#src-03" class="src-tag">[SRC-03]</a>
+              </div>
+              <p class="text-xs text-slate-700 mt-0.5">First officially identifies <strong>information</strong> as a source of danger, citing technological lag against rival powers.</p>
+            </div>
+
+            <div class="relative">
+              <span class="absolute -left-[25px] top-1.5 w-3 h-3 rounded-full bg-[#4A7FB5] ring-2 ring-white"></span>
+              <div class="flex items-center justify-between gap-2">
+                <span class="text-xs font-bold text-[#002654]">2000 &bull; Information Security Doctrine</span>
+                <a href="#src-03" class="src-tag">[SRC-03]</a>
+              </div>
+              <p class="text-xs text-slate-700 mt-0.5">Shaped by Chechen War media lessons; flags "degradation of spiritual values" and "manipulation of information."</p>
+            </div>
+
+            <div class="relative">
+              <span class="absolute -left-[25px] top-1.5 w-3 h-3 rounded-full bg-[#B8973A] ring-2 ring-white"></span>
+              <div class="flex items-center justify-between gap-2">
+                <span class="text-xs font-bold text-[#002654]">2010 &bull; Military Doctrine</span>
+                <a href="#src-04" class="src-tag">[SRC-04]</a>
+              </div>
+              <p class="text-xs text-slate-700 mt-0.5">Frames information warfare as usable <em>prior to</em> the official announcement of war to achieve political goals.</p>
+            </div>
+
+            <div class="relative">
+              <span class="absolute -left-[25px] top-1.5 w-3 h-3 rounded-full bg-[#8B1E24] ring-2 ring-white"></span>
+              <div class="flex items-center justify-between gap-2">
+                <span class="text-xs font-bold text-[#002654]">2014 &bull; Military Doctrine (§15a)</span>
+                <a href="#src-04" class="src-tag">[SRC-04]</a>
+              </div>
+              <p class="text-xs text-slate-700 mt-0.5">Integrates military and non-military measures, targeting foreign NGOs, subversive info, and "color revolutions."</p>
+            </div>
+
+            <div class="relative">
+              <span class="absolute -left-[25px] top-1.5 w-3 h-3 rounded-full bg-[#8B1E24] ring-2 ring-white"></span>
+              <div class="flex items-center justify-between gap-2">
+                <span class="text-xs font-bold text-[#002654]">2016 &bull; Information Security Doctrine (Decree 646)</span>
+                <a href="#src-03" class="src-tag">[SRC-03]</a>
+              </div>
+              <p class="text-xs text-slate-700 mt-0.5">Establishes dual defensive/offensive roles tied to intelligence and countering psychological destabilization.</p>
+            </div>
+
+            <div class="relative">
+              <span class="absolute -left-[25px] top-1.5 w-3 h-3 rounded-full bg-[#001F3F] ring-2 ring-white"></span>
+              <div class="flex items-center justify-between gap-2">
+                <span class="text-xs font-bold text-[#002654]">2021 &bull; National Security Strategy (Decree 400)</span>
+                <a href="#src-05" class="src-tag">[SRC-05]</a>
+              </div>
+              <p class="text-xs text-slate-700 mt-0.5">Moves <strong>information confrontation</strong> directly into the military security section (§57.10).</p>
+            </div>
+
+            <div class="relative">
+              <span class="absolute -left-[25px] top-1.5 w-3 h-3 rounded-full bg-[#001F3F] ring-2 ring-white"></span>
+              <div class="flex items-center justify-between gap-2">
+                <span class="text-xs font-bold text-[#002654]">2023 &bull; Foreign Policy Concept</span>
+                <a href="#src-06" class="src-tag">[SRC-06]</a>
+              </div>
+              <p class="text-xs text-slate-700 mt-0.5">Frames Russia as a unique "civilization-state" leading a multipolar order and countering damaging ICT use (§15.5).</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="pillars" class="space-y-6">
+      <div class="border-b-2 border-[#002654] pb-2">
+        <h2 class="text-2xl font-bold text-[#002654]">4. Information Confrontation: Russia vs. The West</h2>
+        <p class="mt-2 text-sm text-slate-700 max-w-4xl leading-relaxed">
+          Russian military theory divides <em>informatsionnoye protivoborstvo</em> into two tightly fused pillars—<strong>information-technical</strong> and <strong>information-psychological</strong>—creating a holistic domain broader than Western cybersecurity frameworks.
+          <span class="px-1.5 py-0.5 rounded text-[11px] font-semibold badge-analysis ml-1">ANALYSIS</span>
+          <a href="#src-08" class="src-tag">[SRC-08]</a>
+        </p>
+      </div>
+
+      <div class="grid grid-cols-1 lg:grid-cols-2 gap-6">
+        <div class="bg-white border border-slate-300 rounded p-5 shadow-sm flex flex-col">
+          <div class="flex items-center justify-between mb-3">
+            <h3 class="text-sm font-bold uppercase tracking-wider text-[#002654]">Dual Pillars of <em>Informatsionnoye Protivoborstvo</em></h3>
+            <a href="#src-08" class="src-tag">[SRC-08]</a>
+          </div>
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 flex-1">
+            <div class="bg-[#F4F6F9] border-t-4 border-t-[#002654] border border-slate-200 rounded p-4">
+              <div class="text-xs font-bold uppercase tracking-wider text-[#002654]">Information-Technical</div>
+              <ul class="mt-2 space-y-1.5 text-xs text-slate-700">
+                <li>&#8226; Computer Network Operations (CNO)</li>
+                <li>&#8226; Electronic Warfare (EW)</li>
+                <li>&#8226; C2 &amp; navigation disruption</li>
+                <li>&#8226; Digital or physical IT destruction</li>
+              </ul>
+            </div>
+            <div class="bg-[#F4F6F9] border-t-4 border-t-[#8B1E24] border border-slate-200 rounded p-4">
+              <div class="text-xs font-bold uppercase tracking-wider text-[#8B1E24]">Information-Psychological</div>
+              <ul class="mt-2 space-y-1.5 text-xs text-slate-700">
+                <li>&#8226; Mass &amp; social media campaigns</li>
+                <li>&#8226; <em>Dezinformatsiya</em> &amp; propaganda</li>
+                <li>&#8226; Subversion &amp; strategic comms</li>
+                <li>&#8226; Inducing fear, panic &amp; division</li>
+              </ul>
+            </div>
+          </div>
+          <div class="mt-4 text-xs text-slate-700 bg-[#F4F6F9] rounded p-3 border border-slate-200">
+            <strong class="text-[#002654]">Integration Effect:</strong> Technical intrusions are often sequenced with psychological amplification to shape public perception and decision-maker risk calculus without crossing the kinetic threshold.
+          </div>
+        </div>
+
+        <div class="bg-white border border-slate-300 rounded p-5 shadow-sm">
+          <div class="flex items-start justify-between gap-2">
+            <div>
+              <h3 class="text-sm font-bold uppercase tracking-wider text-[#002654]">Conceptual Scope: Russian vs. Western Frameworks</h3>
+              <p class="text-xs text-slate-500 mt-0.5"><span class="font-semibold text-[#7A5C12]">Qualitative comparative scale</span> derived from NATO Defense College FM-9 analysis.</p>
+            </div>
+            <a href="#src-08" class="src-tag shrink-0">[SRC-08]</a>
+          </div>
+          <div class="chart-container mt-3">
+            <canvas id="frameworkBarChart"></canvas>
+          </div>
+          <div class="mt-3 text-xs text-slate-700 bg-[#F4F6F9] rounded p-3 border border-slate-200">
+            <strong class="text-[#002654]">Key Divergence:</strong> Western doctrine separates technical network defense from information operations and largely reserves offensive tools for armed conflict; Russian doctrine integrates both continuously.
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="debates" class="space-y-6">
+      <div class="border-b-2 border-[#002654] pb-2">
+        <h2 class="text-2xl font-bold text-[#002654]">5. Competing Interpretations &amp; Analytical Uncertainties</h2>
+        <p class="mt-2 text-sm text-slate-700 max-w-4xl leading-relaxed">
+          Rigorous strategic analysis preserves scholarly disagreements and attribution limits rather than collapsing Russian behavior into a single narrative.
+          <span class="px-1.5 py-0.5 rounded text-[11px] font-semibold badge-debate ml-1">DEBATE / UNCERTAINTY</span>
+        </p>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-5">
+        <div class="bg-white border border-slate-300 rounded p-5 shadow-sm">
+          <div class="flex items-center justify-between mb-2">
+            <h3 class="text-base font-bold text-[#001F3F]">Defensive vs. Revisionist</h3>
+            <a href="#src-13" class="src-tag">[SRC-13]</a>
+          </div>
+          <p class="text-xs text-slate-700 leading-relaxed">
+            Some scholars (Carnegie 2023) frame Russian information war primarily as a defensive <strong>regime-security and counterinsurgency</strong> reflex. Others emphasize enduring great-power entitlement and revisionism. RAND bridges both: Russia acts both opportunistically and reactively.
+          </p>
+          <div class="mt-3 text-[11px] text-slate-500">Additional source: <a href="#src-14" class="src-tag">[SRC-14]</a></div>
+        </div>
+
+        <div class="bg-white border border-slate-300 rounded p-5 shadow-sm">
+          <div class="flex items-center justify-between mb-2">
+            <h3 class="text-base font-bold text-[#001F3F]">"Gerasimov Doctrine" Myth</h3>
+            <a href="#src-15" class="src-tag">[SRC-15]</a>
+          </div>
+          <p class="text-xs text-slate-700 leading-relaxed">
+            Mark Galeotti—who coined the label—explicitly recanted in 2018, stating it does not exist as a formal doctrine. Gerasimov's 2013 article largely summarized Russia's view of <em>Western</em> warfare (color revolutions) rather than unveiling an original offensive blueprint.
+          </p>
+        </div>
+
+        <div class="bg-white border border-slate-300 rounded p-5 shadow-sm">
+          <div class="flex items-center justify-between mb-2">
+            <h3 class="text-base font-bold text-[#001F3F]">Attribution &amp; Continuity</h3>
+            <a href="#src-12" class="src-tag">[SRC-12]</a>
+          </div>
+          <p class="text-xs text-slate-700 leading-relaxed">
+            Opacity persists over day-to-day tasking between SVR and FSB (e.g., joint vs. sole control of APT29) and exact state command over criminal groups. Meanwhile, aggressive cyber operations ended Russia's "strategic cyber holiday," triggering Western scrutiny.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section id="sources" class="space-y-4">
+      <div class="border-b-2 border-[#002654] pb-2">
+        <h2 class="text-2xl font-bold text-[#002654]">6. Source Traceability Register (DD-01)</h2>
+        <p class="mt-1 text-sm text-slate-700">
+          Every factual claim, doctrinal milestone, and analytical framework above maps to a stable identifier below, preserving provenance for downstream extraction and verification.
+        </p>
+      </div>
+
+      <div class="bg-white border border-slate-300 rounded shadow-sm overflow-x-auto">
+        <table class="min-w-full text-left text-xs border-collapse">
+          <thead class="bg-[#001F3F] text-white uppercase tracking-wider">
+            <tr>
+              <th class="py-2.5 px-3 font-semibold border-b border-slate-300 w-20">ID</th>
+              <th class="py-2.5 px-3 font-semibold border-b border-slate-300">Title / Document</th>
+              <th class="py-2.5 px-3 font-semibold border-b border-slate-300">Author / Organization</th>
+              <th class="py-2.5 px-3 font-semibold border-b border-slate-300 w-20">Date</th>
+              <th class="py-2.5 px-3 font-semibold border-b border-slate-300">Type</th>
+              <th class="py-2.5 px-3 font-semibold border-b border-slate-300">Claims Supported</th>
+            </tr>
+          </thead>
+          <tbody class="divide-y divide-slate-200 text-slate-700">
+            <tr id="src-01" class="hover:bg-[#F4F6F9]">
+              <td class="py-2 px-3 font-mono font-bold text-[#002654]">[SRC-01]</td>
+              <td class="py-2 px-3 font-medium"><em>The Cuckoo's Egg</em> &amp; KGB Active Measures Historical Record</td>
+              <td class="py-2 px-3">Clifford Stoll / Historical Archives</td>
+              <td class="py-2 px-3">1989</td>
+              <td class="py-2 px-3"><span class="px-1.5 py-0.5 rounded text-[10px] font-semibold badge-fact">FACT</span></td>
+              <td class="py-2 px-3">1986–1989 KGB-directed breach of 450+ U.S. military computers; active measures continuity.</td>
+            </tr>
+            <tr id="src-02" class="hover:bg-[#F4F6F9]">
+              <td class="py-2 px-3 font-mono font-bold text-[#002654]">[SRC-02]</td>
+              <td class="py-2 px-3 font-medium">Post-Soviet Russian Diaspora &amp; Near Abroad Assessments</td>
+              <td class="py-2 px-3">Demographic &amp; Policy Studies</td>
+              <td class="py-2 px-3">1991+</td>
+              <td class="py-2 px-3"><span class="px-1.5 py-0.5 rounded text-[10px] font-semibold badge-fact">FACT</span></td>
+              <td class="py-2 px-3">25M+ ethnic Russians outside Russia post-1991; <em>blizhneye zarubezhye</em> policy framing.</td>
+            </tr>
+            <tr id="src-03" class="hover:bg-[#F4F6F9]">
+              <td class="py-2 px-3 font-mono font-bold text-[#002654]">[SRC-03]</td>
+              <td class="py-2 px-3 font-medium">National Security Concept (1997) &amp; Information Security Doctrines (2000, 2016 — Decree 646)</td>
+              <td class="py-2 px-3">Russian Federation (Official Texts)</td>
+              <td class="py-2 px-3">1997–2016</td>
+              <td class="py-2 px-3"><span class="px-1.5 py-0.5 rounded text-[10px] font-semibold badge-fact">FACT</span></td>
+              <td class="py-2 px-3">Information first named as a danger (1997), spiritual/media shift (2000), dual off/def roles (2016).</td>
+            </tr>
+            <tr id="src-04" class="hover:bg-[#F4F6F9]">
+              <td class="py-2 px-3 font-mono font-bold text-[#002654]">[SRC-04]</td>
+              <td class="py-2 px-3 font-medium">Military Doctrines of the Russian Federation (2010 &amp; 2014, §15a)</td>
+              <td class="py-2 px-3">Russian Federation (Official Texts)</td>
+              <td class="py-2 px-3">2010–2014</td>
+              <td class="py-2 px-3"><span class="px-1.5 py-0.5 rounded text-[10px] font-semibold badge-fact">FACT</span></td>
+              <td class="py-2 px-3">Pre-war info warfare (2010); integration of non-military tools &amp; anti-color revolution focus (2014).</td>
+            </tr>
+            <tr id="src-05" class="hover:bg-[#F4F6F9]">
+              <td class="py-2 px-3 font-mono font-bold text-[#002654]">[SRC-05]</td>
+              <td class="py-2 px-3 font-medium">National Security Strategy of the Russian Federation (Decree 400, §57.10)</td>
+              <td class="py-2 px-3">Russian Federation (Official Text)</td>
+              <td class="py-2 px-3">2021</td>
+              <td class="py-2 px-3"><span class="px-1.5 py-0.5 rounded text-[10px] font-semibold badge-fact">FACT</span></td>
+              <td class="py-2 px-3">Formal placement of <em>information confrontation</em> within the military security section.</td>
+            </tr>
+            <tr id="src-06" class="hover:bg-[#F4F6F9]">
+              <td class="py-2 px-3 font-mono font-bold text-[#002654]">[SRC-06]</td>
+              <td class="py-2 px-3 font-medium">Foreign Policy Concept of the Russian Federation (§15.5)</td>
+              <td class="py-2 px-3">Russian Federation (Official Text)</td>
+              <td class="py-2 px-3">2023</td>
+              <td class="py-2 px-3"><span class="px-1.5 py-0.5 rounded text-[10px] font-semibold badge-fact">FACT</span></td>
+              <td class="py-2 px-3">Russia framed as a "civilization-state"; countering damaging ICT use.</td>
+            </tr>
+            <tr id="src-07" class="hover:bg-[#F4F6F9]">
+              <td class="py-2 px-3 font-mono font-bold text-[#002654]">[SRC-07]</td>
+              <td class="py-2 px-3 font-medium">Russian Intelligence &amp; Security Services Institutional Studies</td>
+              <td class="py-2 px-3">Open-Source Intelligence / Think Tanks</td>
+              <td class="py-2 px-3">2022–2025</td>
+              <td class="py-2 px-3"><span class="px-1.5 py-0.5 rounded text-[10px] font-semibold badge-analysis">ANALYSIS</span></td>
+              <td class="py-2 px-3">FSB absorption of FAPSI (2003), Lubyanka Information Security Centre, agency mandate split.</td>
+            </tr>
+            <tr id="src-08" class="hover:bg-[#F4F6F9]">
+              <td class="py-2 px-3 font-mono font-bold text-[#002654]">[SRC-08]</td>
+              <td class="py-2 px-3 font-medium">Russia's Information Confrontation &amp; Conceptual Scope (FM-9)</td>
+              <td class="py-2 px-3">NATO Defense College</td>
+              <td class="py-2 px-3">2018–2023</td>
+              <td class="py-2 px-3"><span class="px-1.5 py-0.5 rounded text-[10px] font-semibold badge-analysis">ANALYSIS</span></td>
+              <td class="py-2 px-3">Dual-pillar model (technical vs. psychological); comparison with Western frameworks.</td>
+            </tr>
+            <tr id="src-09" class="hover:bg-[#F4F6F9]">
+              <td class="py-2 px-3 font-mono font-bold text-[#002654]">[SRC-09]</td>
+              <td class="py-2 px-3 font-medium">Case Studies: Estonia 2007, Sochi/Crimea 2014 &amp; Proxy Ecosystems</td>
+              <td class="py-2 px-3">CERT / Academic Case Literature</td>
+              <td class="py-2 px-3">2007–2022</td>
+              <td class="py-2 px-3"><span class="px-1.5 py-0.5 rounded text-[10px] font-semibold badge-fact">FACT</span></td>
+              <td class="py-2 px-3"><em>Nashi</em>, <em>CyberBerkut</em>, and IRA roles in plausible deniability and hybrid distraction.</td>
+            </tr>
+            <tr id="src-10" class="hover:bg-[#F4F6F9]">
+              <td class="py-2 px-3 font-mono font-bold text-[#002654]">[SRC-10]</td>
+              <td class="py-2 px-3 font-medium">Soviet &amp; Russian Active Measures vs. Hostile Measures</td>
+              <td class="py-2 px-3">Thomas Rid / Academic Literature</td>
+              <td class="py-2 px-3">2020</td>
+              <td class="py-2 px-3"><span class="px-1.5 py-0.5 rounded text-[10px] font-semibold badge-analysis">ANALYSIS</span></td>
+              <td class="py-2 px-3">Distinction between clandestine active measures and broader hostile measures.</td>
+            </tr>
+            <tr id="src-11" class="hover:bg-[#F4F6F9]">
+              <td class="py-2 px-3 font-mono font-bold text-[#002654]">[SRC-11]</td>
+              <td class="py-2 px-3 font-medium">Russia's Reflexive Control Theory &amp; Information Warfare</td>
+              <td class="py-2 px-3">Timothy Thomas / FMSO</td>
+              <td class="py-2 px-3">2004–2016</td>
+              <td class="py-2 px-3"><span class="px-1.5 py-0.5 rounded text-[10px] font-semibold badge-analysis">ANALYSIS</span></td>
+              <td class="py-2 px-3">Four operational elements of reflexive control in Russian decision-shaping.</td>
+            </tr>
+            <tr id="src-12" class="hover:bg-[#F4F6F9]">
+              <td class="py-2 px-3 font-mono font-bold text-[#002654]">[SRC-12]</td>
+              <td class="py-2 px-3 font-medium">Russian Cyber Unit Attributions (APT28, APT29, Sandworm)</td>
+              <td class="py-2 px-3">U.S. DOJ / NCSC / Threat Reports</td>
+              <td class="py-2 px-3">2018–2024</td>
+              <td class="py-2 px-3"><span class="px-1.5 py-0.5 rounded text-[10px] font-semibold badge-debate">DEBATE</span></td>
+              <td class="py-2 px-3">GRU Units 26165 &amp; 74455; uncertainty over SVR vs. joint SVR/FSB control of APT29.</td>
+            </tr>
+            <tr id="src-13" class="hover:bg-[#F4F6F9]">
+              <td class="py-2 px-3 font-mono font-bold text-[#002654]">[SRC-13]</td>
+              <td class="py-2 px-3 font-medium">Russian Strategic Culture &amp; Regime Security Debates</td>
+              <td class="py-2 px-3">Carnegie Endowment for International Peace</td>
+              <td class="py-2 px-3">2023</td>
+              <td class="py-2 px-3"><span class="px-1.5 py-0.5 rounded text-[10px] font-semibold badge-analysis">ANALYSIS</span></td>
+              <td class="py-2 px-3">Defensive regime-security and counterinsurgency framing of Russian information war.</td>
+            </tr>
+            <tr id="src-14" class="hover:bg-[#F4F6F9]">
+              <td class="py-2 px-3 font-mono font-bold text-[#002654]">[SRC-14]</td>
+              <td class="py-2 px-3 font-medium">Opportunistic vs. Reactive Russian Cyber Strategy</td>
+              <td class="py-2 px-3">RAND Corporation / CGSR</td>
+              <td class="py-2 px-3">2019–2023</td>
+              <td class="py-2 px-3"><span class="px-1.5 py-0.5 rounded text-[10px] font-semibold badge-analysis">ANALYSIS</span></td>
+              <td class="py-2 px-3">Synthesis bridging great-power revisionism and reactive threat perception.</td>
+            </tr>
+            <tr id="src-15" class="hover:bg-[#F4F6F9]">
+              <td class="py-2 px-3 font-mono font-bold text-[#002654]">[SRC-15]</td>
+              <td class="py-2 px-3 font-medium">I'm Sorry for Creating the "Gerasimov Doctrine"</td>
+              <td class="py-2 px-3">Mark Galeotti (<em>Foreign Policy</em>)</td>
+              <td class="py-2 px-3">2018</td>
+              <td class="py-2 px-3"><span class="px-1.5 py-0.5 rounded text-[10px] font-semibold badge-debate">DEBATE</span></td>
+              <td class="py-2 px-3">Recantation of the "Gerasimov Doctrine" label; 2013 article as reading of Western warfare.</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="bg-[#001F3F] text-slate-300 border-t-2 border-[#B8973A] py-6 mt-10">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row items-center justify-between gap-2 text-xs">
+      <div>
+        <strong class="text-white">DD-01 — Russian Strategic Culture &amp; Security Thinking</strong>
+      </div>
+      <div>
+        Primary &amp; Secondary Source Dossier (1989–2025) &bull; Cross-referenced register: [SRC-01] to [SRC-15]
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    function wrapLabel(str) {
+      if (str.length <= 16) return str;
+      const words = str.split(' ');
+      const lines = [];
+      let current = '';
+      for (const word of words) {
+        if ((current + ' ' + word).trim().length > 16) {
+          if (current) lines.push(current.trim());
+          current = word;
+        } else {
+          current = (current + ' ' + word).trim();
+        }
+      }
+      if (current) lines.push(current.trim());
+      return lines;
+    }
+
+    const commonTooltip = {
+      callbacks: {
+        title: function(tooltipItems) {
+          const item = tooltipItems[0];
+          const label = item.chart.data.labels[item.dataIndex];
+          return Array.isArray(label) ? label.join(' ') : label;
+        }
+      }
+    };
+
+    Chart.defaults.color = '#334155';
+    Chart.defaults.borderColor = 'rgba(0, 38, 84, 0.12)';
+
+    new Chart(document.getElementById('agencyRadarChart'), {
+      type: 'radar',
+      data: {
+        labels: [
+          'Domestic Regime Control',
+          'Strategic Foreign Espionage',
+          'Disruptive & Destructive Ops',
+          'Kinetic War Integration',
+          'Plausible Deniability'
+        ].map(wrapLabel),
+        datasets: [
+          {
+            label: 'FSB',
+            data: [95, 75, 45, 35, 50],
+            backgroundColor: 'rgba(0, 38, 84, 0.18)',
+            borderColor: '#002654',
+            pointBackgroundColor: '#002654',
+            borderWidth: 2
+          },
+          {
+            label: 'SVR',
+            data: [20, 95, 25, 20, 65],
+            backgroundColor: 'rgba(184, 151, 58, 0.18)',
+            borderColor: '#B8973A',
+            pointBackgroundColor: '#B8973A',
+            borderWidth: 2
+          },
+          {
+            label: 'GRU / GU',
+            data: [15, 70, 95, 95, 60],
+            backgroundColor: 'rgba(139, 30, 36, 0.18)',
+            borderColor: '#8B1E24',
+            pointBackgroundColor: '#8B1E24',
+            borderWidth: 2
+          },
+          {
+            label: 'Proxies',
+            data: [30, 20, 65, 30, 95],
+            backgroundColor: 'rgba(74, 127, 181, 0.18)',
+            borderColor: '#4A7FB5',
+            pointBackgroundColor: '#4A7FB5',
+            borderWidth: 2
+          }
+        ]
+      },
+      options: {
+        responsive: true,
+        maintainAspectRatio: false,
+        scales: {
+          r: {
+            beginAtZero: true,
+            max: 100,
+            ticks: { display: false },
+            grid: { color: 'rgba(0, 38, 84, 0.14)' },
+            angleLines: { color: 'rgba(0, 38, 84, 0.14)' },
+            pointLabels: { color: '#001F3F', font: { size: 11, weight: '600' } }
+          }
+        },
+        plugins: {
+          tooltip: commonTooltip,
+          legend: { position: 'bottom', labels: { boxWidth: 12, padding: 14 } }
+        }
+      }
+    });
+
+    new Chart(document.getElementById('doctrineLineChart'), {
+      type: 'line',
+      data: {
+        labels: ['1993 FPC', '1997 NSC', '2000 ISD', '2010 Mil. Doc.', '2014 Mil. Doc.', '2016 ISD', '2021 NSS', '2023 FPC'].map(wrapLabel),
+        datasets: [
+          {
+            label: 'Securitization of Information Space',
+            data: [15, 35, 50, 62, 76, 84, 94, 98],
+            borderColor: '#002654',
+            backgroundColor: 'rgba(0, 38, 84, 0.12)',
+            fill: true,
+            tension: 0.3,
+            pointRadius: 4,
+            pointBackgroundColor: '#002654'
+          },
+          {
+            label: 'Civilizational & Anti-West Framing',
+            data: [10, 22, 35, 45, 68, 74, 86, 95],
+            borderColor: '#8B1E24',
+            backgroundColor: 'rgba(139, 30, 36, 0.08)',
+            fill: true,
+            tension: 0.3,
+            pointRadius: 4,
+            pointBackgroundColor: '#8B1E24'
+          }
+        ]
+      },
+      options: {
+        responsive: true,
+        maintainAspectRatio: false,
+        scales: {
+          y: {
+            beginAtZero: true,
+            max: 100,
+            title: { display: true, text: 'Relative Emphasis (Illustrative Index)', color: '#475569', font: { size: 11 } }
+          }
+        },
+        plugins: {
+          tooltip: commonTooltip,
+          legend: { position: 'bottom', labels: { boxWidth: 12, padding: 14 } }
+        }
+      }
+    });
+
+    new Chart(document.getElementById('frameworkBarChart'), {
+      type: 'bar',
+      data: {
+        labels: [
+          'Network Defense & Offense',
+          'Psychological & Media Ops',
+          'Peacetime Continuity',
+          'Domestic Info Control',
+          'Asymmetric Grand Strategy'
+        ].map(wrapLabel),
+        datasets: [
+          {
+            label: 'Russian Framework',
+            data: [90, 95, 95, 95, 90],
+            backgroundColor: '#002654',
+            borderRadius: 3
+          },
+          {
+            label: 'Western Framework',
+            data: [90, 40, 45, 25, 45],
+            backgroundColor: '#B8973A',
+            borderRadius: 3
+          }
+        ]
+      },
+      options: {
+        responsive: true,
+        maintainAspectRatio: false,
+        scales: {
+          y: {
+            beginAtZero: true,
+            max: 100,
+            ticks: { stepSize: 25 }
+          }
+        },
+        plugins: {
+          tooltip: commonTooltip,
+          legend: { position: 'bottom', labels: { boxWidth: 12, padding: 14 } }
+        }
+      }
+    });
+  </script>
+</body>
+</html>
